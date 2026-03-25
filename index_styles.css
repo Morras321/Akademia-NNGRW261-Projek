@@ -1,12 +1,12 @@
 @charset "utf-8";
 
 .Hero img {
-	transform: translateY(-170px); /* Beweeg prent na regte plek */
+	transform: translateY(-170px); /* Laat die prent 170px boontoe transformeer */
 }
 
 /* Getuienisse Styles */
 .GetuienisSeksie {
-	padding: 50px 0px;
+	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
 }
 
 .Getuienisse {

@@ -1,0 +1,7 @@
+:root {
+	--background-color: hsl(41, 76%, 92%);
+	--primary-color: hsl(132, 43%, 12%);
+	--secondary-color: hsl(34, 58%, 42%);
+	--ligte-groen: hsl(70, 25%, 69%);
+	--gold: hsl(34, 58%, 42%);
+}

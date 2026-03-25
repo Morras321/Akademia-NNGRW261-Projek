@@ -1,44 +1,46 @@
+@charset "utf-8";
+
 .Hero img {
-	transform: translateY(-250px);
+	transform: translateY(-250px); /* Laat die prent 250px boontoe transformeer */
 }
 
 .Kontak {
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	grid-template-rows: 1fr 50px;
-	grid-template-areas: "General Kaart"
+	display: grid; /* Stel display na grid */
+	grid-template-columns: 1fr 1fr; /* Maak twee kolomme wat ewe groot is */
+	grid-template-rows: 1fr 50px; /* Maak twee rye een wat skaal met die bladsy se groote en een wat 50px bly */
+	grid-template-areas: "General Kaart" /* Maak grid areas */
 						 "General Sosiaal";
-	margin-bottom: 50px;
+	margin-bottom: 50px; /* Stel 'n bottom margin van 50px */
 }
 
 .Kontak .General {
-	grid-area: General;
+	grid-area: General; /* Stel grid area */
 }
 
 .Kontak .General img {
-	width: 40px;
+	width: 40px; /* Stel wydte na 40px */
 }
 
 .Kontak .Kaart {
-	grid-area: Kaart;
-	overflow: hidden;
+	grid-area: Kaart; /* Stel grid area */
+	overflow: hidden; /* Steek oorvloei weg */
 }
 
 .Kontak .Kaart img {
-	width: 100%;
-	padding: 20px;
+	width: 100%; /* Stel wydte na 100% */
+	padding: 20px; /* Stel padding na 20px */
 }
 
 .Kontak .Sosiaal {
-	grid-area: Sosiaal;
-	display: grid;
-	grid-template-columns: repeat(4, 1fr);
+	grid-area: Sosiaal; /* Stel grid area */
+	display: grid; /* Stel display na grid */
+	grid-template-columns: repeat(4, 1fr); /* Maak 4 kolomme wat ewe groot is */
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
 	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
 }
 
 .Kontak .Sosiaal div {
-	width: 50px;
+	width: 50px; /* Stel wydte na 50px */
 }
 
 .Kontak .Sosiaal > div > a {
@@ -48,7 +50,7 @@
 }
 
 .Kontak .Sosiaal > div > a:link, .Kontak .Sosiaal > div > a:visited {
-	background-color: hsl(40, 61%, 74%); /* Stel die agtergrond na wit */
+	background-color: hsl(40, 61%, 74%); /* Stel die agtergrond na ligte geel */
 }
 
 .Kontak .Sosiaal > div > a:active, .Kontak .Sosiaal > div > a:hover {
@@ -63,14 +65,14 @@
 }
 
 .Kontakvorm {
-	background: hsl(70, 25%, 69%);
-	display: grid;
-	justify-content: center;
-	padding: 50px 0px;
+	background: hsl(70, 25%, 69%); /* Stel die agtergrond na ligte groen */
+	display: grid; /* Stel display na grid */
+	justify-content: center; /* Laat in lyn items horizontaal in die middel wees */
+	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
 }
 
 .Kontakvorm > p {
-	width: 1000px;
-	height: 400px;
-	outline: 1px gray dashed;
+	width: 1000px; /* Gee 'n wydte van 1000px */
+	height: 400px; /* Gee 'n hoogte van 400px */
+	outline: 1px gray dashed; /* Gee 'n grys outline */
 }

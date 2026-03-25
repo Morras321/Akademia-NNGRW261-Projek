@@ -1,22 +1,25 @@
+@charset "utf-8";
+
 .Hero img {
-	transform: translateY(-120px);
+	transform: translateY(-120px); /* Laat die prent 120px boontoe transformeer */
 }
 
 .Hero h2, .Hero a {
+	/* Stel teks en border kleur na ligte grys */
 	color: rgb(72, 72, 72);
 	border-color: rgb(72, 72, 72);
 }
 
 .Hero a:hover {
-	background: hsla(18, 34%, 56%, 30%);
+	background: hsla(18, 34%, 56%, 30%); /* Stel deurskynende ligte rooi agtergrond */
 }
 
 .LigteGeel {
-	background-color: hsl(40, 61%, 74%);
+	background-color: hsl(40, 61%, 74%); /* Stel ligte geel agtergrond */
 }
 
 .OorOnsSeksie {
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	padding: 50px 0px;
+	display: grid; /* Laat display grid wees */
+	grid-template-columns: 1fr 1fr; /* Maak 2 kolomme van ewe groote */
+	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
 }

@@ -1,12 +1,14 @@
+@charset "utf-8";
+
 .Hero img {
-	transform: translateY(-200px);
+	transform: translateY(-200px); /* Laat die prent 200px boontoe transformeer */
 }
 
 .Hero a:hover {
-	background: hsla(40, 61%, 74%, 50%);
+	background: hsla(40, 61%, 74%, 50%); /* Maak agtergrond deurskyninde ligte bruin */
 }
 
 .KaartHouer {
-	grid-template-columns: 1fr 1fr;
-	justify-items: center;
+	grid-template-columns: 1fr 1fr; /* Oorskryf vanaf base_styles.css om eerder 2 kolomme te he */
+	justify-items: center; /* Laat items horizontaal in die middel wees */
 }

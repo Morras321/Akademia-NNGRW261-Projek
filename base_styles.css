@@ -1,45 +1,36 @@
 @charset "utf-8";
 
-/* Haal hierdie uit */
-:root {
-	--background-color: hsl(41, 76%, 92%);
-	--primary-color: hsl(132, 43%, 12%);
-	--secondary-color: hsl(34, 58%, 42%);
-	--ligte-groen: hsl(70, 25%, 69%);
-	--gold: hsl(34, 58%, 42%);
-}
-
 /* General */
 * {
-	font: normal normal normal 1.1em / normal Arial, Helvetica, sans-serif; /* Stel 'n default font aan */
+	font: normal normal normal 1.1em / normal Arial, Helvetica, sans-serif; /* Stel 'n default font vir alles aan */
 	color: rgb(51, 51, 51); /* Stel die teks kleur na donker grys */
 }
 
 a {
-	font: normal normal normal 1.1em / normal 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Stel 'n default font aan */
-	text-decoration: none;
+	font: normal normal normal 1.1em / normal 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Stel 'n default font vir links aan */
+	text-decoration: none; /* Haal die onderstreep uit */
 }
 
 a:visited, a:link {
-	color: hsl(41, 76%, 92%); 
+	color: hsl(41, 76%, 92%); /* Stel die default kleur van links */
 }
 
 a:hover, a:active {
-	color: hsl(34, 58%, 42%);
+	color: hsl(34, 58%, 42%); /* Stel die kleur van links wanneer mens daaroor sweef/klik */
 }
 
 h1,h2,h3,h4,h6 {
-	font: normal normal 500 1em / normal Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /* Stel 'n default font aan */
-	text-transform: uppercase;
+	font: normal normal 500 1em / normal Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /* Stel 'n default font vir h1, ens aan */
+	text-transform: uppercase; /* Maak elke letter 'n hoofletter */
 }
 h1 {
-	font-size: 4em;
+	font-size: 4em; /* Stel default font grootte vir h1 */
 }
 h2 {
-	font-size: 2.8em;
+	font-size: 2.8em;/* Stel default font grootte vir h2 */
 }
 h3 {
-	font-size: 2em;
+	font-size: 2em;/* Stel default font grootte vir h3 */
 }
 
 img {
@@ -54,106 +45,87 @@ html {
 .button {
 	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
 	color: white; /* Maak die teks kleur wit */
-	border: none;
+	border: none; /* Haal die border uit */
 	border-radius: 6px; /* Maak die randte rond */
 	width: 200px; /* Stel die wydte na 200px */
 	height: 60px; /* Stel die hoogte na 60px */
-	font-size: 1.2em; /* Maak die teks grootte groot */
+	font-size: 1.2em; /* Maak die teks grootte 1.2em */
 	font-weight: bold; /* Maak die teks gewig bold */
 	text-transform: uppercase; /* Maak die teks alles hoofletters */
-	text-align: center;
-	align-content: center;
+	text-align: center; /* Laat al die teks in die middel wees */
+	align-content: center; /* Laat dinge in die lyn vertikaal in die middel wees */
 }
 
 .button:hover {
-	color: white;
-	background-color: hsl(34, 58%, 42%);
-	box-shadow: 0px 0px 10px hsl(34, 58%, 42%);
+	color: white; /* Maak die kleur wit */
+	background-color: hsl(34, 58%, 42%); /* Maak die agtergrond goud */
+	box-shadow: 0px 0px 10px hsl(34, 58%, 42%); /* Gee 'n goue skaduwee */
 }
 
 /* Beskrywing Styles */
 
 .Beskrywing {
-	margin: 50px 0px;
+	margin: 50px 0px; /* Gee 50px spasie bo en onder */
 }
 
-.Beskrywing h1 {
-	margin: 20px auto;
-	width: 80%;
-	color: hsl(132, 43%, 12%);
+.Beskrywing h1, .Beskrywing h2, .Beskrywing p, .Beskrywing .IconLink, .Beskrywing a {
+	margin: 20px auto; /* Gee 20px spasie bo en onder en auto links en regs */
+	width: 80%; /* Maak die wydte 80% */
+	color: hsl(132, 43%, 12%); /* Maak die teks donker groen */
 }
 
-.Beskrywing h2 {
-	width: 80%;
-	margin: 20px auto;
-	color: hsl(132, 43%, 12%);
-}
-
-.Beskrywing p {
-	width: 80%;
-	margin: 20px auto;
-	color: hsl(132, 43%, 12%);
-}
-
-.Beskrywing .IconLink {
-	width: 80%;
-	margin: 20px auto;
-}
-
-.Beskrywing a {
-	width: 80%;
-	margin: 20px auto;
-	color: hsl(132, 43%, 12%);
+.Beskrywing a:hover, .Beskrywing a:active {
+	text-decoration: underline; /* Gee onderstreep aan links, want die kleur verander nie */
 }
 
 .BeskrywingRegs, .BeskrywingLinks {
-	text-align: left;
-	margin: 10px 0px;
-	height: 100%;
+	text-align: left; /* Laat teks aan die linkerkant wees */
+	margin: 10px 0px; /* Gee 10px spasie bo en onder */
+	height: 100%; /* Stel hoogte na 100% */
 }
 
 .BeskrywingLinks h1 {
-	margin-left: auto;
-	width: 80%;
+	margin-left: auto; /* Stel left margin na auto */
+	width: 80%; /* Gee 'n wydte van 80% */
 }
 
 .BeskrywingLinks p {
-	margin-left: auto;
+	margin-left: auto; /* Stel left margin na auto */
 }
 
 .BeskrywingPrent {
-	margin: auto 25%;
-	width: 400px;
+	margin: auto 25%; /* Stel boonste en onderste margin na auto en links en regs margin na 25% */
+	width: 400px; /* Gee 'n wydte van 400px */
 }
 
 .PrenteGrid {
-	display: grid;
-	grid-template-columns: 200px 200px;
-	grid-template-rows: 1fr 1fr;
-	overflow: hidden;
+	display: grid; /* Stel display na grid */
+	grid-template-columns: 200px 200px; /* Maak twee kolomme van 200px elk */
+	grid-template-rows: 1fr 1fr; /* Maak twee rye wat ewe groot is */
+	overflow: hidden; /* Steek oorvloei weg */
 }
 
 .PrenteGrid > img {
-	height: 100%;
+	height: 100%; /* Stel hoogte na 100% */
 }
 
 .PrenteGrid > img:hover {
-	filter: brightness(50%);
+	filter: brightness(50%); /* Gee 'n filter van brightness 50% op hover */
 }
 
 /* Pryslys Styles */
 
 .Pryslys {
-	background: hsl(70, 25%, 69%);
-	display: grid;
-	justify-content: center;
-	padding: 50px 0px;
+	background: hsl(70, 25%, 69%); /* Stel agtergrond na ligte groen */
+	display: grid; /* Stel display na grid */
+	justify-content: center; /* Laat dinge in lyn horizontaal in die middel wees */
+	padding: 50px 0px; /* Gee 'n padding bo en onder van 50px */
 }
 
 .Pryslys > p {
-	width: 1000px;
-	height: 400px;
-	outline: 1px gray dashed;
+	width: 1000px; /* Gee 'n wydte van 1000px */
+	height: 400px; /* Gee 'n hoogte van 400px */
+	outline: 1px gray dashed; /* Gee 'n grys outline */
 }
 
 /* Om nuwe dele op die blad aan te dui */
@@ -226,29 +198,29 @@ body > header > nav > ul > li > ul > li {
 }
 
 .Hero a {
-	display: block;
+	display: block; /* Stel display na block */
 	position: relative; /* Stel die button as relative sodat dit vrylik rond kan beweeg */
 	background: transparent; /* Maak die agtergrond deurskynend */
 	border: 2px solid white; /* Gee 'n wit border om die knoppie */
-	color: white;
+	color: white; /* Maak teks kleur wit */
 	width: 300px; /* Laat die knoppie groot wees */
 }
 
 .Hero h2, .Hero a {
 	/* Beweeg p na regte plek */
-	bottom: 750px;
-	left: 20px;
+	bottom: 750px; /* Laat die element 750px bo sy initial onderste deel wees */
+	left: 20px; /* Laat die element 20px weg van sy initial linkerkant af wees */
 }
 
 .Hero a:hover {
-	box-shadow: none;
+	box-shadow: none; /* Wat skaduwee weg */
 	background: hsla(132, 43%, 12%, 0.5); /* As ons oor die knoppie hover stel die agtergrond na 'n deursigtige groen */
 }
 
 .ButtonsVertikaal {
-	display: grid;
-	grid-template-rows: 1fr 1fr;
-	gap: 10px;
+	display: grid; /* Stel display na grid */
+	grid-template-rows: 1fr 1fr; /* Maak twee rye wat ewe groot is */
+	gap: 10px; /* Gee 'n gapping van 10px tussen elke item */
 }
 
 /* Kaarte Styles */
@@ -263,7 +235,7 @@ body > header > nav > ul > li > ul > li {
 .kaart {
 	width: 325px; /* Stel 'n wydte van 325px vir elke kaart */
 	height: auto; /* Stel die hoogte na auto */
-	border: 4px solid hsl(40, 61%, 74%); /* Gee 'n groen border vir elke kaart van 4px */
+	border: 4px solid hsl(40, 61%, 74%); /* Gee 'n ligte geel border vir elke kaart van 4px */
 	border-radius: 10px; /* Maak die kante van die kaart rond */
 	display: grid; /* Gee die kaart 'n display van grid */
 	justify-items: center; /* Sit elke item in die kaart horizontaal in die middel */
@@ -283,10 +255,10 @@ body > header > nav > ul > li > ul > li {
 }
 
 .kaart > img.Prent {
-	width: 100%;
-	height: 220px;
-	margin: 0px;
-	padding: 5px;
+	width: 100%; /* Gee 'n wydte van 100% */
+	height: 220px; /* Gee 'n hoogte van 220px */
+	margin: 0px; /* Vat margin weg */
+	padding: 5px; /* Gee 'n padding van 5px */
 }
 
 .kaart > p {
@@ -296,7 +268,7 @@ body > header > nav > ul > li > ul > li {
 }
 
 .kaart > ul {
-	list-style-image: url(Icons/lion-small.png);
+	list-style-image: url(Icons/lion-small.png); /* As daar 'n lys is sit leeu pote in plaas van dots vooraan */
 }
 
 .kaart hr {
@@ -307,11 +279,11 @@ body > header > nav > ul > li > ul > li {
 }
 
 .kaart .button {
-	background-color: hsl(40, 61%, 74%);
+	background-color: hsl(40, 61%, 74%); /* Maak agtergrond ligte geel */
 }
 
 .kaart .button:hover {
-	background-color: hsl(34, 58%, 42%);
+	background-color: hsl(34, 58%, 42%); /* Maak agtergrond goud op hover */
 }
 
 /* Footer Styles */
@@ -362,7 +334,7 @@ body > footer > div.FooterKontak {
 
 .FooterKontak > div.Sosiaal {
 	display: grid; /* Laat die display grid wees */
-	grid-area: sosiaal;
+	grid-area: sosiaal; /* Stel die grid area waar die element moet wees */
 	grid-template-columns: 1fr 1fr 1fr 1fr; /* Maak vier kolomme van ewe grootte */
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
 	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
@@ -375,7 +347,7 @@ body > footer > div.FooterKontak {
 }
 
 .FooterKontak > div.Sosiaal > div > a:link, .FooterKontak > div.Sosiaal > div > a:visited {
-	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond na wit */
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond na ligte geel */
 }
 
 .FooterKontak > div.Sosiaal > div > a:active, .FooterKontak > div.Sosiaal > div > a:hover {

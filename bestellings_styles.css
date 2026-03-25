@@ -1,9 +1,5 @@
-.Hero img {
-	transform: translateY(-350px);
-}
+@charset "utf-8";
 
-.Hero h2, .Hero a {
-	/* Beweeg p na regte plek */
-	color: white;
-	border-color: white;
+.Hero img {
+	transform: translateY(-350px); /* Laat die prent 350px boontoe transformeer */
 }

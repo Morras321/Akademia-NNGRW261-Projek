@@ -1,10 +1,9 @@
+@charset "utf-8";
+
 .Hero img {
-	transform: translateY(-20px);
+	transform: translateY(-20px); /* Laat die prent 20px boontoe transformeer */
 }
 
 .Hero h2, .Hero a {
-	/* Beweeg p na regte plek */
-	color: white;
-	border-color: white;
-	bottom: 380px;
+	bottom: 380px; /* Laat elemente 380px boontoe skuif van onder af */
 }
