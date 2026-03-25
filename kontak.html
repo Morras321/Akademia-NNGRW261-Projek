@@ -10,20 +10,22 @@
 -->
 	<meta charset="utf-8" />
 	<title>Leeuspoor Kontak</title>
-	<link rel="stylesheet" href="layout.css">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="base_styles.css">
+	<link rel="stylesheet" href="kontak_styles.css">
 </head>
 
 <body>
 	<header>
 		<!--Logo - Image gemaak deur Copilot AI-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo" href="index.html">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
 			<ul>
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a href="besprekings.html">Besprekings</a>
+					<a id="dropdown" href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><a href="jag.html">Jag</a></li>
@@ -36,66 +38,97 @@
 		</nav>
 	</header>
 
-    <!--Hero-Seksie-->
-    <section>
-        <!--Wydverspreide beeld-->
-        <header>
-			<!--Cool Image: https://images.unsplash.com/photo-1608321412201-377ea447f433?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D-->
-            <img id="kontak-image" src="https://images.unsplash.com/photo-1510956630235-4eca070461af?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Kontak Image">
-        </header>
-    </section>
+	<!--Hero-Seksie-->
+	<section class="Hero">
+		<!--Wydverspreide beeld-->
+		<!--Cool Image: https://images.unsplash.com/photo-1608321412201-377ea447f433?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D-->
+		<img id="kontak-image" src="https://images.unsplash.com/photo-1510956630235-4eca070461af?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Kontak Image">
+		<h2>
+			Kontak Ons
+		</h2>
+		<a class="button">Epos Ons Nou</a>
+	</section>
 
 	<!--Kontak Inligting en Kaart-->
-	<section>
+	<h1>Kontak Inligting</h1>
+	<section class="Kontak">
 		<!--Kontak Inligting-->
-		<div>
-			<h1>Kontak Inligting</h1>
-			<p></p>
+		<div class="General Beskrywing BeskrywingLinks">
+			<h1>Kontak Ons Nou</h1>
+			<div class="IconLink">
+				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+			</div>
+			<div class="IconLink">
+				<img src="Icons/phone-solid-full.svg" alt="Phone">
+				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			</div>
+			<div class="IconLink">
+				<img src="Icons/envelope-solid-full.svg" alt="">
+				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+			</div>
+			<div>
+				<h2>Kantoor Ure</h2>
+				<p>
+					Maandag - Vrydag 8:00 - 17:00<br>
+					Saterdag - Sondag 9:00 - 14:00
+				</p>
+			</div>
 		</div>
 
 		<!--Kaart-->
-		<div>
-			<h1>Kaart</h1>
-			<p></p>
+		<div class="Kaart Beskrywing">
+			<img src="Prente/Kaart.png" alt="Kaart">
+		</div>
+
+		<div class="Sosiaal">
+			<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+			<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+			<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+			<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 		</div>
 	</section>
 
 	<!--Kontakvorm-->
-	<section>
-		<h1>Kontakvorm</h1>
-		<p></p>
+	<h1>Kontakvorm</h1>
+	<section class="Kontakvorm">
+		<!--Pryslys-->
+		<p>Kontakvorm seksie</p>
+		<a class="button">Stuur</a>
 	</section>
 
-<footer>
+	<footer>
 		<!--Logo-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Kontak Besonderhede-->
-		<div>
-			<!--Alle ikone is vanaf https://fontawesome.com -->
-			<div>
-				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
-				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
 			</div>
-			<div>
-				<img src="Icons/phone-solid-full.svg" alt="Phone">
-				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 			</div>
-			<div>
-				<img src="Icons/envelope-solid-full.svg" alt="">
-				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
-			</div>
-		</div>
-		<!--Sosiale Media-->
-		<div>
-			<!--Gaan lees oor hoe om elke logo te gebruik-->
-			<img src="Icons/Facebook_Logo_Primary.png" alt="Facebook" href="">
-			<img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram" href="">
-			<img src="Icons/yt_icon_red_digital.png" alt="Youtube" href="">
-			<img src="Icons/logo-black.png" alt="X" href="">
 		</div>
 
 		<!--Credits Section-->
-		<div>
+		<div class="FooterCredits">
 			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
 			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
 			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>

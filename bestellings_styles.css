@@ -1,0 +1,9 @@
+.Hero img {
+	transform: translateY(-350px);
+}
+
+.Hero h2, .Hero a {
+	/* Beweeg p na regte plek */
+	color: white;
+	border-color: white;
+}

@@ -1,0 +1,12 @@
+.Hero img {
+	transform: translateY(-200px);
+}
+
+.Hero a:hover {
+	background: hsla(40, 61%, 74%, 50%);
+}
+
+.KaartHouer {
+	grid-template-columns: 1fr 1fr;
+	justify-items: center;
+}

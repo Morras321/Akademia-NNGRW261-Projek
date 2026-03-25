@@ -10,20 +10,22 @@
 -->
 	<meta charset="utf-8" />
 	<title>Leeuspoor Bestellings</title>
-	<link rel="stylesheet" href="layout.css">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="base_styles.css">
+	<link rel="stylesheet" href="bestellings_styles.css">
 </head>
 
 <body>
 	<header>
 		<!--Logo - Image gemaak deur Copilot AI-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo" href="index.html">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
 			<ul>
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a href="besprekings.html">Besprekings</a>
+					<a id="dropdown" href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><a href="jag.html">Jag</a></li>
@@ -37,59 +39,72 @@
 	</header>
 
 	<!--Hero-Seksie-->
-	<section>
+	<section class="Hero">
 		<!--Wydverspreide beeld-->
-		<header>
-			<img src="https://images.unsplash.com/photo-1692970502570-3c2802c1e4b5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bestellings Image">
-		</header>
+		<img src="https://images.unsplash.com/photo-1692970502570-3c2802c1e4b5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bestellings Image">
+		<h2>
+			Van Die Veld tot Jou Tafel
+		</h2>
+		<a class="button">Bestel Nou</a>
 	</section>
 
 	<!--Hoe Bestellings Werk-->
-	<section>
-		<p></p>
+	<h1>How Werk Dit?</h1>
+	<section class="Beskrywing">
+		<p>
+			By Leeuspoor glo ons dat die plaaservaring nie net eindig wanneer jy vertrek nie. Ons het ’n bestelstelsel ontwikkel wat jou toelaat om die gees van die veld saam huis toe te neem. Bestellings kan maklik aanlyn geplaas word via ons webwerf, waar jy jou produkte kies, jou besonderhede invul en veilig betaal. Ons span verwerk elke bestelling met sorg en pak dit professioneel, sodat jou items in perfekte toestand by jou aankom. Versending word regoor Suid-Afrika aangebied, en jy ontvang ’n bevestiging en opvolgkommunikasie sodra jou bestelling op pad is.
+		</p>
+		<p>
+			Ons produkte weerspieël die karakter van Leeuspoor en die plaaslewe. Jy kan kies uit vars en verwerkte wildsvleis, insluitend biltong, droëwors en spesiale snitte wat met trots voorberei word. Daar is ook handgemaakte suveniere en plaasware — van leerprodukte tot dekoritems wat die veld se gees vasvang. Vir gaste wat ’n herinnering aan hul jag wil hou, bied ons ook gepersonaliseerde items aan, soos gegraveerde messe of unieke geskenkpakkette. Elke produk is gekies om kwaliteit, egtheid en trots te weerspieël.
+		</p>
+		<p>
+			Bestel by Leeuspoor is meer as net ’n transaksie — dit is ’n verlenging van jou ervaring op die plaas. Ons wil hê dat elke pakket wat jy ontvang, jou herinner aan die veld, die kampvuur en die avonture wat jy beleef het. Daarom word ons produkte met sorg verpak en dikwels vergesel van ’n persoonlike boodskap of ’n klein plaasgeskenk. Dit maak jou bestelling ’n ervaring op sigself, en nie net ’n aankoop nie. Ons doel is dat jy, selfs tuis, steeds die trots en warmte van Leeuspoor kan ervaar.
+		</p>
 	</section>
 
 	<!--Bestellings Pryslys-->
-	<section>
+	<h1>Pryslys</h1>
+	<section class="Pryslys">
 		<!--Soektog Funksie-->
-		<h1>Soek</h1>
-		<p></p>
+		<a class="button">Soek</a><br>
 
 		<!--Pryslys-->
-		<h1>Pryse</h1>
-		<p></p>
+		<p>Pryslys Tabel</p>
+		<a class="button">Bestel</a>
 	</section>
 
 	<footer>
 		<!--Logo-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Kontak Besonderhede-->
-		<div>
-			<!--Alle ikone is vanaf https://fontawesome.com -->
-			<div>
-				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
-				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
 			</div>
-			<div>
-				<img src="Icons/phone-solid-full.svg" alt="Phone">
-				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 			</div>
-			<div>
-				<img src="Icons/envelope-solid-full.svg" alt="">
-				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
-			</div>
-		</div>
-		<!--Sosiale Media-->
-		<div>
-			<!--Gaan lees oor hoe om elke logo te gebruik-->
-			<img src="Icons/Facebook_Logo_Primary.png" alt="Facebook" href="">
-			<img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram" href="">
-			<img src="Icons/yt_icon_red_digital.png" alt="Youtube" href="">
-			<img src="Icons/logo-black.png" alt="X" href="">
 		</div>
 
 		<!--Credits Section-->
-		<div>
+		<div class="FooterCredits">
 			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
 			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
 			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>

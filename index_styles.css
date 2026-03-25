@@ -1,0 +1,88 @@
+@charset "utf-8";
+
+.Hero img {
+	transform: translateY(-170px); /* Beweeg prent na regte plek */
+}
+
+/* Getuienisse Styles */
+.GetuienisSeksie {
+	padding: 50px 0px;
+}
+
+.Getuienisse {
+	display: grid; /* Stel na display grid */
+	background-color: hsl(34, 58%, 42%); /* Stel agtergrond na goud */
+	width: 90%; /* Stel wydte na 90% */
+	justify-items: center; /* Laat alle items in die horizontale middel wees */
+	margin: 10px auto; /* Stel die boonste en onderste margin na 10px en die regs en links margin na auto */
+	border-radius: 10px; /* Maak die randte rond */
+	padding: 10px; /* Gee 'n padding van 10px */
+}
+
+.Getuienisse hr {
+	border: none; /* Wat default border weg */
+	width: 100%; /* Stel die wydte na 100% */
+	height: 1px; /* Maak die hoogte 10px */
+	background: linear-gradient(to right, transparent, hsl(40, 61%, 74%), hsl(40, 61%, 74%), transparent); /* Stel die agtergrond na 'n liniere gradient wat van deurskynend na ligte geel en weer na deurskynend gaan */
+}
+
+.Getuienisse > hr {
+	margin-top: 50px; /* Stel die boonste margin na 50px */
+	height: 2px; /* Stel die hoofte na 2px vir as dit die titel hr is */
+}
+
+.Getuienisse > .GetuienisHouer {
+	margin-top: -20px; /* Laat die getuienisse nader aan die titel beweeg */
+}
+
+.Getuienisse > img {
+	width: 10%; /* Stel die wydte na 10%, die hoogte stel homself dat die ratio nog steeds die selfde bly */
+	position: relative; /* Stel die position na relatief */
+	bottom: 50%; /* Laat die prent oor die hr gaan in die helfde */
+}
+
+.GetuienisHouer {
+	width: 100%; /* Stel die wydte na 100% */
+	display: grid; /* Stel die display na grid */
+	grid-template-columns: 1fr 1fr 1fr; /* Maak 3 kolomme wat ewe groot is */
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur na goud */
+	justify-items: center; /* Laat die items horizontaal in die middel wees */
+}
+
+.Getuienis {
+	width: 325px; /* Stel 'n wydte van 325px vir elke getuienis */
+	height: auto; /* Stel die hoogte na auto */
+	color: hsl(40, 61%, 74%); /* Stel die teks kleur na ligte geel */
+}
+
+.Getuienis > p {
+	quotes: "\201C" "\201D"; /* Stel die quotes */
+	text-align: center; /* Laat die teks in die middel wees */
+	color: hsl(40, 61%, 74%); /* Stel die teks kleur na ligte geel */
+}
+
+.Getuienis > p::before {
+	content: open-quote; /* Stel die oop quote */
+	font-family: 'Times New Roman', Times, serif; /* Gee dit 'n ander font */
+	font-size: 1.6em; /* Maak hom groter */
+	font-weight: bold; /* Maak hom bold */
+}
+
+.Getuienis > p::after {
+	content: close-quote; /* Stel die toe quote */
+	font-family: 'Times New Roman', Times, serif; /* Gee dit 'n ander font */
+	font-size: 1.6em; /* Maak hom groter */
+	font-weight: bold; /* Maak hom bold */
+}
+
+.Getuienis > div {
+	text-align: center; /* Laat die teks in die middel wees */
+	filter: brightness(1.1); /* Laat die h1 van die getuienis bietjie ligter wees */
+	color: hsl(40, 61%, 74%); /* Stel die teks kleur na ligte geel */
+}
+
+.Getuienis > div::before {
+	content: "-"; /* Sit 'n - aan die voorkant van die h1 */
+	font-size: 1.6em; /* Maak dit bietjie groter */
+	font-weight: bold; /* Maak dit bold */
+}

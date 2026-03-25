@@ -10,20 +10,22 @@
 -->
 	<meta charset="utf-8" />
 	<title>Leeuspoor Oor Ons</title>
-	<link rel="stylesheet" href="layout.css">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="base_styles.css">
+	<link rel="stylesheet" href="oor_ons_styles.css">
 </head>
 
 <body>
 	<header>
 		<!--Logo - Image gemaak deur Copilot AI-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo" href="index.html">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
 			<ul>
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a href="besprekings.html">Besprekings</a>
+					<a id="dropdown" href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><a href="jag.html">Jag</a></li>
@@ -37,64 +39,115 @@
 	</header>
 
 	<!--Hero-Seksie-->
-	<section>
+	<section class="Hero">
 		<!--Wydverspreide beeld-->
-		<header>
-			<img id="oorons-image" src="https://images.unsplash.com/photo-1646401457968-2d092f870388?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Oor Ons Image">
-		</header>
+		<img id="oorons-image" src="https://images.unsplash.com/photo-1646401457968-2d092f870388?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Oor Ons Image">
+		<h2>
+			Oor LeeuSpoor Jagplaas
+		</h2>
+		<div class="ButtonsVertikaal">
+			<a class="button">Bespreek Nou</a>
+			<a class="button">Bestel Nou</a>
+		</div>
 	</section>
 
 	<!--Agtergrond-->
-	<section>
-		<p>
-
-		</p>
+	<section class="OorOnsSeksie">
+		<div class="BeskrywingPrent PrenteGrid">
+			<img src="https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?q=80&w=786&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Leeu">
+			<img src="https://images.unsplash.com/photo-1539028418546-92c27329347a?q=80&w=746&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Volstruis">
+			<img src="https://images.unsplash.com/photo-1595836171657-748287f3c45e?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Springbok">
+			<img src="https://images.unsplash.com/photo-1608321412201-377ea447f433?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Krokodil">
+		</div>
+		<div class="Beskrywing BeskrywingRegs">
+			<h1>Ons Storie</h1>
+			<p>
+				Leeuspoor is ’n wildsplaas met ’n verskil — ’n plek waar die krag van die natuur en die trots van Afrikaans boerdery saamvloei.
+			</p>
+			<p>
+				Ons is geleë in die hart van Suid-Afrika, waar die veld nog asemhaal en die diere hul spore vrylik trap.
+			</p>
+			<p>
+				Hier leef die leeu nie net in naam nie, maar in gees. Ons plaas is gebou op ’n liefde vir die land, ’n passie vir wildbewaring en ’n visie om iets unieks aan elke besoeker te bied.
+			</p>
+			<p>
+				Of jy kom vir jag, verblyf of net om die stilte van die veld te ervaar — Leeuspoor is ’n bestemming wat jou siel voed en jou storie verryk.
+			</p>
+		</div>
 	</section>
 
 	<!--Misie en Visie-->
-	<section>
-		<p>
-
-		</p>
+	<section class="OorOnsSeksie LigteGeel">
+		<div class="Beskrywing BeskrywingLinks">
+			<h1>Ons Missie</h1>
+			<p>
+				Ons missie is eenvoudig maar kragtig: om die wildernis te bewaar, te deel en te benut op ’n wyse wat volhoubaar, eties en betekenisvol is.
+			</p>
+			<p>
+				By Leeuspoor glo ons dat elke dier, elke spoor en elke stukkie veld ’n doel het. Ons streef daarna om ’n balans te handhaaf tussen kommersiële sukses en ekologiese verantwoordelikheid.
+			</p>
+			<p>
+				Jag word hier met respek en kundigheid benader, verblyf word met sorg en styl aangebied, en elke ervaring is ontwerp om jou nader aan die natuur te bring.
+			</p>
+			<p>
+				Ons bou nie net ’n plaas nie — ons bou ’n nalatenskap van Afrikaans trots en natuurlike eerbied.
+			</p>
+		</div>
+		<img class="BeskrywingPrent" src="https://images.unsplash.com/photo-1531386151447-fd76ad50012f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Slang">
 	</section>
 
 	<!--Plaas Werkers-->
-	<section>
-		<p>
-
-		</p>
+	<section class="OorOnsSeksie">
+		<img class="BeskrywingPrent" src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+		<div class="Beskrywing BeskrywingRegs">
+			<h1>Ons Span</h1>
+			<p>
+				Agter elke suksesvolle plaas staan ’n span wat leef vir wat hulle doen.
+			</p>
+			<p>
+				By Leeuspoor is ons mense nie net werkers nie — hulle is storievertellers, veldkenners, gasvryheidsambassadeurs en jaggidsen met jare se ondervinding.
+			</p>
+			<p>
+				Van die eerste groet tot die laaste kampvuurgeselsie, ons span is daar om jou ervaring onvergeetlik te maak.
+			</p>
+			<p>
+				Hulle ken die veld, verstaan die diere en weet hoe om elke besoeker tuis te laat voel. Ons glo in diens met trots, in kennis wat gedeel word, en in ’n span wat saamwerk om Leeuspoor se naam met waardigheid te dra.
+			</p>
+		</div>
 	</section>
 
 	<footer>
 		<!--Logo-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Kontak Besonderhede-->
-		<div>
-			<!--Alle ikone is vanaf https://fontawesome.com -->
-			<div>
-				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
-				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
 			</div>
-			<div>
-				<img src="Icons/phone-solid-full.svg" alt="Phone">
-				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 			</div>
-			<div>
-				<img src="Icons/envelope-solid-full.svg" alt="">
-				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
-			</div>
-		</div>
-		<!--Sosiale Media-->
-		<div>
-			<!--Gaan lees oor hoe om elke logo te gebruik-->
-			<img src="Icons/Facebook_Logo_Primary.png" alt="Facebook" href="">
-			<img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram" href="">
-			<img src="Icons/yt_icon_red_digital.png" alt="Youtube" href="">
-			<img src="Icons/logo-black.png" alt="X" href="">
 		</div>
 
 		<!--Credits Section-->
-		<div>
+		<div class="FooterCredits">
 			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
 			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
 			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>

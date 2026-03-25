@@ -10,20 +10,22 @@
 -->
 	<meta charset="utf-8" />
 	<title>Leeuspoor Verblyf</title>
-	<link rel="stylesheet" href="layout.css">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="base_styles.css">
+	<link rel="stylesheet" href="verblyf_styles.css">
 </head>
 
 <body>
 	<header>
 		<!--Logo - Image gemaak deur Copilot AI-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo" href="index.html">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
 			<ul>
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a href="besprekings.html">Besprekings</a>
+					<a id="dropdown" href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><a href="jag.html">Jag</a></li>
@@ -37,54 +39,68 @@
 	</header>
 
 	<!--Hero-Seksie-->
-	<section>
+	<section class="Hero">
 		<!--Wydverspreide beeld-->
-		<header>
-			<img src="https://images.unsplash.com/photo-1541793647037-86afaddc1cf0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Verblyf Image">
-		</header>
+		<!--<img src="https://images.unsplash.com/photo-1541793647037-86afaddc1cf0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Verblyf Image">-->
+		<img src="https://www.awf.org/sites/default/files/Website_SpeciesPage_Impala01_Hero.jpg" alt="Impala">
+		<h2>
+			Rus Waar Die Veld Asemhaal
+		</h2>
 	</section>
 
 	<!--Inligting-->
-	<section>
-		<p></p>
+	<h1>Hoe Werk Dit?</h1>
+	<section class="Beskrywing">
+		<p>
+			Leeuspoor bied ’n verskeidenheid verblyfopsies wat pas by elke gas se behoeftes — van knus chalets tot luukse wildkampe. Ons chalets is volledig toegerus met privaat badkamers, kombuisgeriewe en uitsigte oor die veld. Elke chalet kan tot vier volwassenes akkommodeer, met ’n dubbelbed en twee enkelbeddens. Vir groter groepe bied ons wildkamp-eenhede wat tot ses persone kan huisves, ideaal vir gesinne of vriende wat saam reis. Die wildkampe het oop leefruimtes, buitebraai-areas en toegang tot die kampvuurkring, waar gaste saans saamkuier onder die sterre.
+		</p>
+		<p>
+			Verblyf by Leeuspoor is ontwerp om jou ’n rustige, natuurlike ervaring te gee sonder om gerief op te offer. Elke eenheid is geleë in ’n stil hoek van die plaas, sodat jy die veld se klanke en atmosfeer ten volle kan ervaar. Gaste word verwelkom met vars linne, warm water, en ’n mandjie vol plaasprodukte vir ontbyt. Daar is wandelpaaie naby die verblyf, asook uitkykpunte waar jy wild kan sien sonder om die kamp te verlaat. Ons personeel is altyd beskikbaar vir hulp, en kan uitstappies of aktiwiteite vir jou reël.
+		</p>
+		<p>
+			Ons verblyf is nie net ’n plek om te rus nie — dis deel van die Leeuspoor-ervaring. Elke kamp het toegang tot gemeenskaplike geriewe soos die kampvuurkring, eetarea en ontvangs. Daar is WiFi in sekere areas, maar ons moedig gaste aan om te ontkoppel en die natuur te geniet. Kinders is welkom, en ons bied veilige speelareas en gesinsvriendelike aktiwiteite. Verblyf kan vooraf bespreek word, en spesiale versoeke soos romantiese opstellings of groepbesprekings word met graagte hanteer.
+		</p>
 	</section>
 
 	<!--Pryslys-->
-	<section>
-		<p></p>
-		<button>Bespreek</button>
+	<h1>Bespreek</h1>
+	<section class="Pryslys">
+		<p>Pryslys Tabel</p>
+		<a class="button">Bespreek</a>
 	</section>
 
 	<footer>
 		<!--Logo-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Kontak Besonderhede-->
-		<div>
-			<!--Alle ikone is vanaf https://fontawesome.com -->
-			<div>
-				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
-				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
 			</div>
-			<div>
-				<img src="Icons/phone-solid-full.svg" alt="Phone">
-				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 			</div>
-			<div>
-				<img src="Icons/envelope-solid-full.svg" alt="">
-				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
-			</div>
-		</div>
-		<!--Sosiale Media-->
-		<div>
-			<!--Gaan lees oor hoe om elke logo te gebruik-->
-			<img src="Icons/Facebook_Logo_Primary.png" alt="Facebook" href="">
-			<img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram" href="">
-			<img src="Icons/yt_icon_red_digital.png" alt="Youtube" href="">
-			<img src="Icons/logo-black.png" alt="X" href="">
 		</div>
 
 		<!--Credits Section-->
-		<div>
+		<div class="FooterCredits">
 			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
 			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
 			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>

@@ -1,0 +1,22 @@
+.Hero img {
+	transform: translateY(-120px);
+}
+
+.Hero h2, .Hero a {
+	color: rgb(72, 72, 72);
+	border-color: rgb(72, 72, 72);
+}
+
+.Hero a:hover {
+	background: hsla(18, 34%, 56%, 30%);
+}
+
+.LigteGeel {
+	background-color: hsl(40, 61%, 74%);
+}
+
+.OorOnsSeksie {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	padding: 50px 0px;
+}

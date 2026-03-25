@@ -1,0 +1,76 @@
+.Hero img {
+	transform: translateY(-250px);
+}
+
+.Kontak {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 50px;
+	grid-template-areas: "General Kaart"
+						 "General Sosiaal";
+	margin-bottom: 50px;
+}
+
+.Kontak .General {
+	grid-area: General;
+}
+
+.Kontak .General img {
+	width: 40px;
+}
+
+.Kontak .Kaart {
+	grid-area: Kaart;
+	overflow: hidden;
+}
+
+.Kontak .Kaart img {
+	width: 100%;
+	padding: 20px;
+}
+
+.Kontak .Sosiaal {
+	grid-area: Sosiaal;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	align-items: center; /* Laat die items binne vertikaal in die middel wees */
+	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
+}
+
+.Kontak .Sosiaal div {
+	width: 50px;
+}
+
+.Kontak .Sosiaal > div > a {
+	display: block; /* Maak die a 'n blok */
+	width: 50px; /* Gee dit 'n wydte van 50px */
+	border-radius: 26px; /* Maak die randte rond, in hierdie geval maak dit 'n volle sirkel */
+}
+
+.Kontak .Sosiaal > div > a:link, .Kontak .Sosiaal > div > a:visited {
+	background-color: hsl(40, 61%, 74%); /* Stel die agtergrond na wit */
+}
+
+.Kontak .Sosiaal > div > a:active, .Kontak .Sosiaal > div > a:hover {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond na goud */
+}
+
+.Kontak .Sosiaal > div > a > img {
+	display: block; /* Laat die prent 'n blok wees */
+	width: 50px; /* Gee dit 'n wydte van 50px */
+	height: 50px; /* Gee dit 'n hoogte van 50px */
+	padding: 10px; /* Gee dit 'n padding van 10px */
+}
+
+.Kontakvorm {
+	background: hsl(70, 25%, 69%);
+	display: grid;
+	justify-content: center;
+	padding: 50px 0px;
+}
+
+.Kontakvorm > p {
+	width: 1000px;
+	height: 400px;
+	outline: 1px gray dashed;
+}

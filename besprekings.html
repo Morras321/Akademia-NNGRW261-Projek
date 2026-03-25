@@ -10,20 +10,22 @@
 -->
 	<meta charset="utf-8" />
 	<title>Leeuspoor Besprekings</title>
-	<link rel="stylesheet" href="layout.css">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="base_styles.css">
+	<link rel="stylesheet" href="besprekings_styles.css">
 </head>
 
 <body>
 	<header>
 		<!--Logo - Image gemaak deur Copilot AI-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo" href="index.html">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
 			<ul>
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a href="besprekings.html">Besprekings</a>
+					<a id="dropdown" href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><a href="jag.html">Jag</a></li>
@@ -36,63 +38,90 @@
 		</nav>
 	</header>
 
-    <!--Hero-Seksie-->
-    <section>
-        <!--Wydverspreide beeld-->
-        <header>
-            <img src="https://images.unsplash.com/photo-1527644702050-c947a80cdf38?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Besprekings Image">
-        </header>
-    </section>
+	<!--Hero-Seksie-->
+	<section class="Hero">
+		<!--Wydverspreide beeld-->
+		<img src="https://images.unsplash.com/photo-1527644702050-c947a80cdf38?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Besprekings Image">
+		<h2>
+			Kom Bespreek Jou Plek Nou
+		</h2>
+		<div class="ButtonsVertikaal">
+			<a class="button">Jag</a>
+			<a class="button">Verblyf</a>
+		</div>
+	</section>
 
-	<!--Tipe Besprekings-->
-	<section>
-		<!--Jag-->
-		<div>
-			<h1>Jag</h1>
-			<p></p>
-			<button>Leer Meer</button>
-			<button>Bespreek</button>
+	<h1>Wat om te doen</h1>
+	<section class="KaartHouer">
+		<!--Jag Kaart-->
+		<div class="kaart">
+			<img class="Prent" src="https://images.unsplash.com/photo-1591121768868-f537609281ba?q=80&w=1262&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+			<hr>
+			<h3>Jag</h3>
+			<img src="Icons/bullseye-solid-full.svg" alt="Bullseye"> <!--Jag Icon-->
+			<hr>
+			<p>
+				Ervaar die opwinding van jag in die hart van die wildernis. By Leeuspoor bied ons professionele, etiese jaggeleenthede vir die avontuurlustige siel — met begeleiding, veiligheid en respek vir die natuur as kernwaardes.
+			</p>
+			<ul>
+				<li>Geleide Jagtoere</li>
+				<li>Verskeie JagPakkette</li>
+				<li>Kampvuur Stories</li>
+			</ul>
+			<a class="button">Bespreek</a>
 		</div>
 
-		<!--Verblyf-->
-		<div>
-			<h1>Verblyf</h1>
-			<p></p>
-			<button>Leer Meer</button>
-			<button>Bespreek</button>
+		<!--Verblyf Kaart-->
+		<div class="kaart">
+			<img class="Prent" src="https://images.unsplash.com/photo-1657215223750-c4988d4a2635?q=80&w=1099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+			<hr>
+			<h3>Verblyf</h3>
+			<img src="Icons/bed-solid-full.svg" alt="Bed"> <!--Verblyf Icon-->
+			<hr>
+			<p>
+				Ontsnap na die stilte van die veld met ons unieke verblyfopsies. Van rustieke chalets tot luukse wildkamp-ervarings — Leeuspoor bied jou ’n plek waar jy kan rus, herlaai en die natuur van naby beleef.
+			</p>
+			<ul>
+				<li>Luukse Kampe</li>
+				<li>Natuurwandalings</li>
+				<li>Sterrekyke en Kampvuur</li>
+			</ul>
+			<a class="button">Bespreek</a>
 		</div>
 	</section>
 
 	<footer>
 		<!--Logo-->
-		<img src="Prente/Leeuspoor Logo 3.png" alt="Logo">
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Kontak Besonderhede-->
-		<div>
-			<!--Alle ikone is vanaf https://fontawesome.com -->
-			<div>
-				<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
-				<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
 			</div>
-			<div>
-				<img src="Icons/phone-solid-full.svg" alt="Phone">
-				<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
 			</div>
-			<div>
-				<img src="Icons/envelope-solid-full.svg" alt="">
-				<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
-			</div>
-		</div>
-		<!--Sosiale Media-->
-		<div>
-			<!--Gaan lees oor hoe om elke logo te gebruik-->
-			<img src="Icons/Facebook_Logo_Primary.png" alt="Facebook" href="">
-			<img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram" href="">
-			<img src="Icons/yt_icon_red_digital.png" alt="Youtube" href="">
-			<img src="Icons/logo-black.png" alt="X" href="">
 		</div>
 
 		<!--Credits Section-->
-		<div>
+		<div class="FooterCredits">
 			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
 			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
 			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>

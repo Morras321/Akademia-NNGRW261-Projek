@@ -1,0 +1,398 @@
+@charset "utf-8";
+
+/* Haal hierdie uit */
+:root {
+	--background-color: hsl(41, 76%, 92%);
+	--primary-color: hsl(132, 43%, 12%);
+	--secondary-color: hsl(34, 58%, 42%);
+	--ligte-groen: hsl(70, 25%, 69%);
+	--gold: hsl(34, 58%, 42%);
+}
+
+/* General */
+* {
+	font: normal normal normal 1.1em / normal Arial, Helvetica, sans-serif; /* Stel 'n default font aan */
+	color: rgb(51, 51, 51); /* Stel die teks kleur na donker grys */
+}
+
+a {
+	font: normal normal normal 1.1em / normal 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Stel 'n default font aan */
+	text-decoration: none;
+}
+
+a:visited, a:link {
+	color: hsl(41, 76%, 92%); 
+}
+
+a:hover, a:active {
+	color: hsl(34, 58%, 42%);
+}
+
+h1,h2,h3,h4,h6 {
+	font: normal normal 500 1em / normal Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /* Stel 'n default font aan */
+	text-transform: uppercase;
+}
+h1 {
+	font-size: 4em;
+}
+h2 {
+	font-size: 2.8em;
+}
+h3 {
+	font-size: 2em;
+}
+
+img {
+	width: 100%; /* Gee elke prent die wydte van 100% */
+}
+
+/* Main */
+html {
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond kleur na beige */
+}
+
+.button {
+	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
+	color: white; /* Maak die teks kleur wit */
+	border: none;
+	border-radius: 6px; /* Maak die randte rond */
+	width: 200px; /* Stel die wydte na 200px */
+	height: 60px; /* Stel die hoogte na 60px */
+	font-size: 1.2em; /* Maak die teks grootte groot */
+	font-weight: bold; /* Maak die teks gewig bold */
+	text-transform: uppercase; /* Maak die teks alles hoofletters */
+	text-align: center;
+	align-content: center;
+}
+
+.button:hover {
+	color: white;
+	background-color: hsl(34, 58%, 42%);
+	box-shadow: 0px 0px 10px hsl(34, 58%, 42%);
+}
+
+/* Beskrywing Styles */
+
+.Beskrywing {
+	margin: 50px 0px;
+}
+
+.Beskrywing h1 {
+	margin: 20px auto;
+	width: 80%;
+	color: hsl(132, 43%, 12%);
+}
+
+.Beskrywing h2 {
+	width: 80%;
+	margin: 20px auto;
+	color: hsl(132, 43%, 12%);
+}
+
+.Beskrywing p {
+	width: 80%;
+	margin: 20px auto;
+	color: hsl(132, 43%, 12%);
+}
+
+.Beskrywing .IconLink {
+	width: 80%;
+	margin: 20px auto;
+}
+
+.Beskrywing a {
+	width: 80%;
+	margin: 20px auto;
+	color: hsl(132, 43%, 12%);
+}
+
+.BeskrywingRegs, .BeskrywingLinks {
+	text-align: left;
+	margin: 10px 0px;
+	height: 100%;
+}
+
+.BeskrywingLinks h1 {
+	margin-left: auto;
+	width: 80%;
+}
+
+.BeskrywingLinks p {
+	margin-left: auto;
+}
+
+.BeskrywingPrent {
+	margin: auto 25%;
+	width: 400px;
+}
+
+.PrenteGrid {
+	display: grid;
+	grid-template-columns: 200px 200px;
+	grid-template-rows: 1fr 1fr;
+	overflow: hidden;
+}
+
+.PrenteGrid > img {
+	height: 100%;
+}
+
+.PrenteGrid > img:hover {
+	filter: brightness(50%);
+}
+
+/* Pryslys Styles */
+
+.Pryslys {
+	background: hsl(70, 25%, 69%);
+	display: grid;
+	justify-content: center;
+	padding: 50px 0px;
+}
+
+.Pryslys > p {
+	width: 1000px;
+	height: 400px;
+	outline: 1px gray dashed;
+}
+
+/* Om nuwe dele op die blad aan te dui */
+body > h1 {
+	width: 100%; /* Stel die wydte na 100% */
+	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
+	color: white; /* Maak die teks kleur wit */
+	padding: 20px 0px; /* Stel die bo en onder padding 20px en links en regs padding 0px */
+	text-align: center; /* Laat die teks in die middel wees */
+}
+
+/* Navigasie Styles */
+body > header {
+	display: grid; /* Laat die hele header element 'n grid wees */
+	grid-template-columns: 1fr 2fr; /* Maak twee kolomme. Die tweede kolom is 2 keer grooter as die eerste een */
+	grid-template-rows: 128px; /* Maak die hoogte van die grid presies 128px */
+	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond groen */
+	text-align: center; /* Laat die teks in die middel van die element wys */
+}
+
+body > header > a > img{ /* Logo prent */
+	display: block; /* Laat die prent 'n blok wees */
+	width: auto; /* Hierdie auto laat die prentjie nie sy aspekverhouding hou */
+	height: 100%; /* Maak die prent se hoogte so groot soos die grid ry sin */
+	padding: 10px 10px 10px 20px; /* laat die prent nie die kante van die grid raak nie, deur om dit 'n padding te gee van 10px bo,regs en onder en 20px links */
+}
+
+body > header > nav > ul {
+	list-style-type: none; /* Wat die default kolle weg van die ul */
+	height: 100%; /* Maak die hoogte so groot soos die grid ry sin */
+	align-content: center; /* Laat die li elemente vertikaal in die middel wees */
+}
+
+body > header > nav > ul > li {
+	display: block; /* Laat elke li element 'n blok wees */
+	float: left; /* Maak dat hulle langs mekaar wys */
+	width: 20%; /* Daar is 5 li elemente so die breedte moet 20% wees vir hulle om reg gespasieer te wees */
+}
+
+body > header > nav > ul > li a {
+	display: block; /* Laat elke a element 'n blok wees */
+	width: 100%; /* Maak die a so wyd soos die li element */
+}
+
+body > header > nav > ul > li > ul {
+	display: none; /* How die submenu weggesteek by default */
+}
+
+body > header > nav > ul > li:hover > ul {
+	display: block; /* Laat die submenu wys wanneer daar gehover word */
+}
+
+body > header > nav > ul > li > ul > li {
+	margin: 5px 0px; /* Gee die submenu items 5px margin bo en onder en geen margin links en regs */
+}
+
+/* Hero Styles */
+.Hero {
+	height: 570px; /* Maak die hoogte van die voorblad prent seksie dat dit tot by die onderkant van die skerm kom */
+	overflow: hidden; /* Steek enige oorvloei van die seksie weg */
+}
+
+.Hero img {
+	height: auto; /* Stel die hoogte van die prent da die aspekverhouding gehou word. Die prent sal waarskynlik oorvloei, maar dis hoekom ons overflow-hidden het */
+}
+
+.Hero h2 {
+	position: relative; /* Stel die p as relative sodat dit vrylik rond kan beweeg */
+	color: white; /* Laat die teks wit wees */
+}
+
+.Hero a {
+	display: block;
+	position: relative; /* Stel die button as relative sodat dit vrylik rond kan beweeg */
+	background: transparent; /* Maak die agtergrond deurskynend */
+	border: 2px solid white; /* Gee 'n wit border om die knoppie */
+	color: white;
+	width: 300px; /* Laat die knoppie groot wees */
+}
+
+.Hero h2, .Hero a {
+	/* Beweeg p na regte plek */
+	bottom: 750px;
+	left: 20px;
+}
+
+.Hero a:hover {
+	box-shadow: none;
+	background: hsla(132, 43%, 12%, 0.5); /* As ons oor die knoppie hover stel die agtergrond na 'n deursigtige groen */
+}
+
+.ButtonsVertikaal {
+	display: grid;
+	grid-template-rows: 1fr 1fr;
+	gap: 10px;
+}
+
+/* Kaarte Styles */
+.KaartHouer {
+	display: grid; /* Gee die kaarte seksie 'n display van grid */
+	grid-template-columns: 1fr 1fr 1fr; /* Maak drie kolomme wat elkeen dieselfde hoeveelheid spasie opvat */
+	gap: 10%; /* Gee 'n spasie van 10% tussen elke kaart */
+	margin: 50px 10%; /* Gee 'n bo en onder margin van 50px en 'n liks en regs spasie van 10% */
+	min-height: 500px; /* Stel die hoogte van die seksie na 500px */
+}
+
+.kaart {
+	width: 325px; /* Stel 'n wydte van 325px vir elke kaart */
+	height: auto; /* Stel die hoogte na auto */
+	border: 4px solid hsl(40, 61%, 74%); /* Gee 'n groen border vir elke kaart van 4px */
+	border-radius: 10px; /* Maak die kante van die kaart rond */
+	display: grid; /* Gee die kaart 'n display van grid */
+	justify-items: center; /* Sit elke item in die kaart horizontaal in die middel */
+	align-items: center; /* Sit elke item in die kaart vertikaal in die middel */
+}
+
+.kaart:hover {
+	box-shadow: 0px 0px 10px; /* Gee 'n skaduwee vir die kaart as die muis daaroor hover */
+}
+
+.kaart > * {
+	margin: 10px; /* Gee elke item in die kaart 'n margin van 10px */
+}
+
+.kaart > img {
+	width: 20%; /* Gee elke prent in die kaart 'n max-wydte van 20% */
+}
+
+.kaart > img.Prent {
+	width: 100%;
+	height: 220px;
+	margin: 0px;
+	padding: 5px;
+}
+
+.kaart > p {
+	width: 80%; /* Gee elke beskrywing van die kaart 'n wydte van 80% */
+	text-align: center; /* Laat die teks in die middel wees */
+	height: 100%; /* Stel die hoogte van die p na 100% */
+}
+
+.kaart > ul {
+	list-style-image: url(Icons/lion-small.png);
+}
+
+.kaart hr {
+	border: none; /* Wat default border weg */
+	width: 100%; /* Stel die wydte na 100% */
+	height: 2px; /* Maak die hoogte 10px */
+	background: linear-gradient(to right, transparent, hsl(40, 61%, 74%), hsl(40, 61%, 74%), transparent); /* Stel die agtergrond na 'n liniere gradient wat van deurskynend na ligte geel en weer na deurskynend gaan */
+}
+
+.kaart .button {
+	background-color: hsl(40, 61%, 74%);
+}
+
+.kaart .button:hover {
+	background-color: hsl(34, 58%, 42%);
+}
+
+/* Footer Styles */
+body > footer {
+	display: grid; /* Gee die footer 'n display van grid */
+	grid-template-columns: 1fr 3fr; /* Maak twee kolomme van ratio 1:3 */
+	grid-template-areas: "logo kontak" /* Stel die areas van die grid */
+						 "credits credits";
+	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
+	padding: 20px 10px 10px; /* Gee 'n padding bo van 20px en oorals anders 10px */
+}
+
+body > footer > a {
+	grid-area: logo; /* Stel die area in die grid waar die prent moet wees */
+	display: block; /* Maak die prent 'n blok */
+	width: 40%; /* Gee die prent 'n wydte van 40% */
+	margin-left: auto; /* Laat die prent na die regterkant toe skuif */
+	margin-right: 10px; /* Stel die prent 10px weg van die regterkant */
+}
+
+body > footer > div.FooterKontak {
+	display: grid; /* Gee 'n display van grid */
+	grid-area: kontak; /* Stel die area van die ouer grid */
+	grid-template-columns: 1fr 1fr; /* Gee twee kolomme wat dieselfde spasieering sal he */
+	grid-template-areas: "general sosiaal"; /* Stel die areas van die grid */
+}
+
+.FooterKontak > div.General {
+	grid-area: general; /* Stel die area waar die elment moet wees */
+	display: grid; /* Gee 'n display van grid */
+}
+
+.FooterKontak > div.General > div {
+	display: grid; /* Gee 'n display van grid */
+	grid-template-columns: 1fr 2fr; /* Maak twee kolomme van ration 1:2 */
+}
+
+.FooterKontak > div.General > div > img {
+	margin-left: auto; /* Laat die prent na die regterkant toe skuif */
+	margin-right: 10px; /* Stel die prent 10px weg van die regterkant af */
+	width: 40px; /* Gee die prent 'n max-wydte van 20% */
+}
+
+.FooterKontak > div.General > div > img {
+	display: block; /* Maak die prent 'n blok */
+	width: 40px; /* Gee die prent 'n wydte van 50px */
+}
+
+.FooterKontak > div.Sosiaal {
+	display: grid; /* Laat die display grid wees */
+	grid-area: sosiaal;
+	grid-template-columns: 1fr 1fr 1fr 1fr; /* Maak vier kolomme van ewe grootte */
+	align-items: center; /* Laat die items binne vertikaal in die middel wees */
+	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
+}
+
+.FooterKontak > div.Sosiaal > div > a {
+	display: block; /* Maak die a 'n blok */
+	width: 50px; /* Gee dit 'n wydte van 50px */
+	border-radius: 26px; /* Maak die randte rond, in hierdie geval maak dit 'n volle sirkel */
+}
+
+.FooterKontak > div.Sosiaal > div > a:link, .FooterKontak > div.Sosiaal > div > a:visited {
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond na wit */
+}
+
+.FooterKontak > div.Sosiaal > div > a:active, .FooterKontak > div.Sosiaal > div > a:hover {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond na goud */
+}
+
+.FooterKontak > div.Sosiaal > div > a > img {
+	display: block; /* Laat die prent 'n blok wees */
+	width: 50px; /* Gee dit 'n wydte van 50px */
+	height: 50px; /* Gee dit 'n hoogte van 50px */
+	padding: 10px; /* Gee dit 'n padding van 10px */
+}
+
+body > footer > div.FooterCredits {
+	display: grid; /* Stel die display na grid */
+	grid-area: credits; /* Stel die egrid area */
+	grid-template-columns: 1fr 1fr 1fr 1fr; /* Maak 4 kolomme van ewe grootte */
+	margin-top: 20px; /* Stel die boonste margin na 20px */
+	justify-items: center; /* Laat die items horizontaal in die middel wees */
+}
