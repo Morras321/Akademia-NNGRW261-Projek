@@ -33,6 +33,19 @@ h3 {
 	font-size: 2em;/* Stel default font grootte vir h3 */
 }
 
+@media only screen and (max-width: 550px) {
+	h1 {
+		font-size: 3em; /* Stel die teks grootte van die h1 teks wanneer die skerm 550 en minder pixels is */
+	}
+}
+
+hr {
+	border: none; /* Wat default border weg */
+	width: 100%; /* Stel die wydte na 100% */
+	height: 3px; /* Maak die hoogte 10px */
+	background: linear-gradient(to right, transparent, hsl(40, 61%, 74%), hsl(40, 61%, 74%), transparent); /* Stel die agtergrond na 'n liniere gradient wat van deurskynend na ligte geel en weer na deurskynend gaan */
+}
+
 img {
 	width: 100%; /* Gee elke prent die wydte van 100% */
 }
@@ -82,6 +95,7 @@ html {
 	text-align: left; /* Laat teks aan die linkerkant wees */
 	margin: 10px 0px; /* Gee 10px spasie bo en onder */
 	height: 100%; /* Stel hoogte na 100% */
+	width: 50%; /* Stel wydte na 50% */
 }
 
 .BeskrywingLinks h1 {
@@ -94,7 +108,7 @@ html {
 }
 
 .BeskrywingPrent {
-	margin: auto 25%; /* Stel boonste en onderste margin na auto en links en regs margin na 25% */
+	margin: auto 50px auto auto; /* Stel regter margin na 50px en elke ander margin na 50px */
 	width: 400px; /* Gee 'n wydte van 400px */
 }
 
@@ -113,19 +127,192 @@ html {
 	filter: brightness(50%); /* Gee 'n filter van brightness 50% op hover */
 }
 
+@media only screen and (max-width: 950px) {
+	.BeskrywingPrent {
+		margin: auto; /* Stel die margin wanneer die skerm 950 en minder pixels is */
+	}
+
+	.BeskrywingRegs, .BeskrywingLinks {
+		width: 100%; /* Stel die wydte wanneer die skerm 950 en minder pixels is */
+	}
+}
+
+@media only screen and (max-width: 430px) {
+	.BeskrywingPrent {
+		width: 200px; /* Stel die wydte wanneer die skerm 430 en minder pixels is */
+	}
+
+	.PrenteGrid {
+		grid-template-columns: 100px 100px; /* Stel die grid se kolom groottes wanneer die skerm 430 en minder pixels is */
+	}
+}
+
 /* Pryslys Styles */
 
 .Pryslys {
 	background: hsl(70, 25%, 69%); /* Stel agtergrond na ligte groen */
-	display: grid; /* Stel display na grid */
+	display: flex; /* Stel display na flex */
+	flex-direction: column; /* Laat die items binne in onder mekaar wys */
 	justify-content: center; /* Laat dinge in lyn horizontaal in die middel wees */
 	padding: 50px 0px; /* Gee 'n padding bo en onder van 50px */
+	align-items: center; /* Laat die items binne in in die middel vertikaal wys */
 }
 
-.Pryslys > p {
-	width: 1000px; /* Gee 'n wydte van 1000px */
-	height: 400px; /* Gee 'n hoogte van 400px */
-	outline: 1px gray dashed; /* Gee 'n grys outline */
+/* Tabel Styles */
+
+.tableContainer {
+	width: 80%; /* Stel wydte na 80% */
+	overflow-x: auto; /* Laat horizontale oorvloei automaties na scroll toe verander as die skerm te klein word */
+	justify-content: center; /* Laat die items horizontaal in die middel wees */
+}
+
+table {
+	border-collapse: collapse; /* Laat die borders van elke cell in die tabel saam smelt en nie 'n gaping maak nie */
+	overflow: scroll; /* Laat die oorvloei van die tabel na scroll toe gaan */
+	font-size: 0.8em; /* Stel teks groote na 0.8em */
+	margin: 0px auto; /* Stel boonste en onderste margin na 0px en linker en regter na auto */
+}
+
+th, td {
+	border: 2px solid hsl(132, 43%, 12%); /* Gee elke cell in die tabel 'n donker groen border */
+	padding: 5px; /* Stel padding na 5px */
+	vertical-align: top; /* Laat die teks boaan wys */
+	text-align: left; /* Laat die teks aan die linkerkant wys */
+}
+
+caption {
+	caption-side: top; /* Laat die tabel se caption boaan die tabel wys */
+	text-align: left; /* Laat die caption se teks aan die linkerkant wys */
+	font: normal normal 500 3em / normal Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /* Stel 'n default font vir h1, ens aan */
+	text-transform: uppercase; /* Maak elke letter 'n hoofletter */
+	color: white; /* Stel die teks kleur na wit */
+}
+
+col#eersteKol {
+	background-color: hsl(40, 61%, 74%); /* Stel die agtergrond kleur */
+	column-width: 150px; /* Stel die wydte van die kolom */
+}
+
+col#anderKols {
+	column-width: 75px; /* Stel die wydte van die kolom */
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond kleur */
+}
+
+.subCategory {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
+	text-align: center; /* Laat die teks in die middel wys */
+}
+
+thead {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
+}
+
+thead th {
+	padding: 15px 0px; /* Stel die boonste en onderste padding na 15px en die linker en regter padding na 0px */
+}
+
+/* Form Styles */
+
+.formHead {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
+	display: flex; /* Laat die display flex wees */
+	flex-direction: column; /* Laat die items binne in ondermekaar wys */
+	text-align: center; /* Laat die teks in die middel wys */
+	align-items: center; /* Laat die items binne in vertikaal in die middel wys */
+	width: 100%; /* Stel die wydte na 100% */
+}
+
+.formHead > * {
+	width: 70%; /* Stel die wydte na 70% */
+	margin: 20px 0px; /* Stel die boonste en onderste margin na 20px en die linker en regter margin na 0px */
+	color: hsl(41, 76%, 92%); /* Stel die teks kleur */
+}
+
+.formHead > p {
+	margin: 0px 0px 20px; /* Stel die boonste, linker en regter margin na 0px en die onderste margin na 20px */
+}
+
+.vormKnoppies {
+	display: flex; /* Laat die display flex wees */
+	width: 100%; /* Stel die wydte na 100% */
+	justify-content: center; /* Laat die items binne in horizontaal in die middel wys */
+	gap: 20px; /* Laat daar 'n gaping van 20px tussen elke knoppie wees */
+}
+
+.vormKnoppies > input {
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
+	margin: 20px 10px; /* Stel die boonste en onderste margin na 20px en die linker en regter margin na 10px */
+	flex: 0 1 200px; /* Laat die input nie kan groei nie, maar laat krimp en stel die default wydte na 200px */
+}
+
+div.formColumn {
+	display: flex; /* Laat die display flex wees */
+	flex-flow: row wrap; /* Laat die items binnein langs mekaar wys en as daar nie genoeg spasie is vir 'n item op die skerm nie, laat hom onder die ander wys */
+	justify-content: space-evenly; /* Laat die items horizontaal 'n ewe hoeveelheid van mekaar af wees */
+	gap: 20px; /* Laat daar 'n gaping van 20px tussen elke item in die kolom wees */
+}
+
+div.formColumn > div.formRow {
+	flex: 1 1 0px; /* Laat die input kan groei en krimp en stel die default wydte na 0px */
+}
+
+div.formRow {
+	display: flex; /* Laat die display flex wees */
+	flex-flow: row wrap; /* Laat die items binnein langs mekaar wys en as daar nie genoeg spasie is vir 'n item op die skerm nie, laat hom onder die ander wys */
+	margin: 7px 0px; /* Stel die boonste en onderste margin na 7px en die linker en regter margin na 0px */
+}
+
+div.formRow > * {
+	flex: 1 1 150px; /* Laat die input kan groei en krimp en stel die default wydte na 150px */
+}
+
+form {
+	display: flex; /* Laat die display flex wees */
+	flex-direction: column; /* Laat die items binne in ondermekaar wys */
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond kleur */
+	box-shadow: 0px 0px 10px gray; /* Gee 'n grys skaduwee */
+	align-items: center; /* Laat die items binne in vertikaal in die middel wys */
+	width: 80%; /* Stel die wydte na 80% */
+	overflow: auto; /* Laat die oorvloei van die from auto wees */
+}
+
+form > fieldset {
+	flex: 1 1 100px; /* Laat die input kan groei en krimp en stel die default wydte na 100px */
+	font-size: 0.85em; /* Stel die teks grootte na 0.85em */
+	padding: 10px; /* Stel die padding na 10px */
+	border: 0px; /* Haal die default border uit */
+	border-top: 2px solid gray; /* Gee 'n 2px border boaan */
+	margin: 0px; /* Stel die margin na 0px */
+	width: 90%; /* Stel die wydte na 90% */
+}
+
+legend {
+	font: normal normal 500 1.5em / normal Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /* Stel 'n default font vir h1, ens aan */
+	color: hsl(34, 58%, 42%); /* Stel die teks kleur */
+	padding: 5px; /* Stel die padding na 5px */
+	margin: 0px auto; /* Stel die boonste en onderste margin na 0px en die linker en regter margin na auto */
+}
+
+textarea {
+	margin-top: 10px; /* Stel die boonste margin na 10px */
+	height: 100px; /* Stel die hoogte na 100px */
+	width: 95%; /* Stel die wydte na 95% */
+}
+
+div.formRow > input.spinner {
+	flex: 0 0 50px; /* Laat die input nie kan groei of krimp nie en stel die default wydte na 50px */
+}
+
+input:focus, select:focus, textarea:focus {
+	background-color: hsl(40, 61%, 74%); /* Stel die agtergrond kleur wanneer daar op een van die teks input tipes gedruk word */
+}
+
+input:focus:valid {
+	background: rgb(220, 255, 220); /* Stel die agtergrond kleur wanneer daar op een van die teks input tipes gedruk word en die teks volg die form se reels */
+}
+
+input:focus:invalid {
+	background: rgb(255, 232, 233); /* Stel die agtergrond kleur wanneer daar op een van die teks input tipes gedruk word en die teks volg nie die form se reels nie */
 }
 
 /* Om nuwe dele op die blad aan te dui */
@@ -149,11 +336,28 @@ body > header {
 body > header > a > img{ /* Logo prent */
 	display: block; /* Laat die prent 'n blok wees */
 	width: auto; /* Hierdie auto laat die prentjie nie sy aspekverhouding hou */
-	height: 100%; /* Maak die prent se hoogte so groot soos die grid ry sin */
+	width: 138px;
+	height: 128px; /* Maak die prent se hoogte so groot soos die grid ry sin */
 	padding: 10px 10px 10px 20px; /* laat die prent nie die kante van die grid raak nie, deur om dit 'n padding te gee van 10px bo,regs en onder en 20px links */
 }
 
+a#navicon {
+	display: none;
+}
+
+a#navicon > img {
+	width: auto;
+}
+
+body > header > nav {
+	height: auto;
+}
+
 body > header > nav > ul {
+	width: 100%;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
 	list-style-type: none; /* Wat die default kolle weg van die ul */
 	height: 100%; /* Maak die hoogte so groot soos die grid ry sin */
 	align-content: center; /* Laat die li elemente vertikaal in die middel wees */
@@ -162,7 +366,7 @@ body > header > nav > ul {
 body > header > nav > ul > li {
 	display: block; /* Laat elke li element 'n blok wees */
 	float: left; /* Maak dat hulle langs mekaar wys */
-	width: 20%; /* Daar is 5 li elemente so die breedte moet 20% wees vir hulle om reg gespasieer te wees */
+	/*width: 20%; /* Daar is 5 li elemente so die breedte moet 20% wees vir hulle om reg gespasieer te wees */
 }
 
 body > header > nav > ul > li a {
@@ -176,10 +380,53 @@ body > header > nav > ul > li > ul {
 
 body > header > nav > ul > li:hover > ul {
 	display: block; /* Laat die submenu wys wanneer daar gehover word */
+	position: absolute;
+	z-index: 1;
+	margin-left: 0px;
+	background: hsl(132, 43%, 12%);
+	width: 100px;
 }
 
 body > header > nav > ul > li > ul > li {
 	margin: 5px 0px; /* Gee die submenu items 5px margin bo en onder en geen margin links en regs */
+}
+
+@media only screen and (max-width: 650px) {
+	body > header {
+		display: flex;
+		flex-flow: column;
+	}
+
+	body > header > a {
+		display: flex;
+		justify-content: center;
+	}
+
+	body > header > a > img {
+		padding: 10px;
+		height: 138px;
+	}
+
+	body > header > nav {
+		display: flex;
+		flex-flow: column;
+		align-content: space-evenly;
+	}
+	
+	a#navicon {
+		display: block;
+	}
+
+	body > header > nav > ul {
+		display: none;
+	}
+
+	a#navicon:hover+ul, body > header > nav > ul:hover {
+		display: flex;
+		flex-flow: column;
+		gap: 10px;
+		padding: 10px 0px;
+	}
 }
 
 /* Hero Styles */
@@ -189,7 +436,8 @@ body > header > nav > ul > li > ul > li {
 }
 
 .Hero img {
-	height: auto; /* Stel die hoogte van die prent da die aspekverhouding gehou word. Die prent sal waarskynlik oorvloei, maar dis hoekom ons overflow-hidden het */
+	object-fit: cover;
+	height: 100%; /* Stel die hoogte van die prent da die aspekverhouding gehou word. Die prent sal waarskynlik oorvloei, maar dis hoekom ons overflow-hidden het */
 }
 
 .Hero h2 {
@@ -208,7 +456,7 @@ body > header > nav > ul > li > ul > li {
 
 .Hero h2, .Hero a {
 	/* Beweeg p na regte plek */
-	bottom: 750px; /* Laat die element 750px bo sy initial onderste deel wees */
+	bottom: 350px; /* Laat die element 750px bo sy initial onderste deel wees */
 	left: 20px; /* Laat die element 20px weg van sy initial linkerkant af wees */
 }
 
@@ -223,27 +471,43 @@ body > header > nav > ul > li > ul > li {
 	gap: 10px; /* Gee 'n gapping van 10px tussen elke item */
 }
 
+@media only screen and (max-width: 350px) {
+	.Hero a {
+		width: 200px;
+	}
+}
+
 /* Kaarte Styles */
 .KaartHouer {
-	display: grid; /* Gee die kaarte seksie 'n display van grid */
-	grid-template-columns: 1fr 1fr 1fr; /* Maak drie kolomme wat elkeen dieselfde hoeveelheid spasie opvat */
-	gap: 10%; /* Gee 'n spasie van 10% tussen elke kaart */
-	margin: 50px 10%; /* Gee 'n bo en onder margin van 50px en 'n liks en regs spasie van 10% */
+	display: flex; /* Gee die kaarte seksie 'n display van grid */
+	flex-flow: row wrap;
+	justify-content: space-evenly;
+	align-content: space-evenly;
+	align-items: center;
+	gap: 10px;
+	margin: 50px 50px; /* Gee 'n bo en onder margin van 50px en 'n liks en regs spasie van 10% */
 	min-height: 500px; /* Stel die hoogte van die seksie na 500px */
 }
 
 .kaart {
-	width: 325px; /* Stel 'n wydte van 325px vir elke kaart */
-	height: auto; /* Stel die hoogte na auto */
+	flex: 0 0 325px;
+	width: 325px;
+	/*height: 500px; /* Stel die hoogte na auto */
 	border: 4px solid hsl(40, 61%, 74%); /* Gee 'n ligte geel border vir elke kaart van 4px */
 	border-radius: 10px; /* Maak die kante van die kaart rond */
-	display: grid; /* Gee die kaart 'n display van grid */
+	display: flex; /* Gee die kaart 'n display van grid */
+	flex-flow: column;
 	justify-items: center; /* Sit elke item in die kaart horizontaal in die middel */
 	align-items: center; /* Sit elke item in die kaart vertikaal in die middel */
+	margin: 0px 10px;
 }
 
 .kaart:hover {
 	box-shadow: 0px 0px 10px; /* Gee 'n skaduwee vir die kaart as die muis daaroor hover */
+}
+
+.minHeightKaart {
+	min-height: 500px;
 }
 
 .kaart > * {
@@ -264,18 +528,12 @@ body > header > nav > ul > li > ul > li {
 .kaart > p {
 	width: 80%; /* Gee elke beskrywing van die kaart 'n wydte van 80% */
 	text-align: center; /* Laat die teks in die middel wees */
-	height: 100%; /* Stel die hoogte van die p na 100% */
+	height: fit-content; /* Stel die hoogte van die p na 100% */
+	margin: auto 0px;
 }
 
 .kaart > ul {
 	list-style-image: url(Icons/lion-small.png); /* As daar 'n lys is sit leeu pote in plaas van dots vooraan */
-}
-
-.kaart hr {
-	border: none; /* Wat default border weg */
-	width: 100%; /* Stel die wydte na 100% */
-	height: 2px; /* Maak die hoogte 10px */
-	background: linear-gradient(to right, transparent, hsl(40, 61%, 74%), hsl(40, 61%, 74%), transparent); /* Stel die agtergrond na 'n liniere gradient wat van deurskynend na ligte geel en weer na deurskynend gaan */
 }
 
 .kaart .button {
@@ -286,7 +544,33 @@ body > header > nav > ul > li > ul > li {
 	background-color: hsl(34, 58%, 42%); /* Maak agtergrond goud op hover */
 }
 
+@media only screen and (max-width: 470px) {
+	.KaartHouer {
+		margin: 50px 20px;
+	}
+
+	.kaart {
+		flex: 1 1;
+	}
+}
+
+@media only screen and (max-width: 400px) {
+	.Pryslys .button {
+		font-size: 0.7em;
+	}
+}
+
+@media only screen and (max-width: 330px) {
+	.button {
+		width: 100px;
+	}
+}
+
 /* Footer Styles */
+body > footer hr {
+	display: none;
+}
+
 body > footer {
 	display: grid; /* Gee die footer 'n display van grid */
 	grid-template-columns: 1fr 3fr; /* Maak twee kolomme van ratio 1:3 */
@@ -299,45 +583,53 @@ body > footer {
 body > footer > a {
 	grid-area: logo; /* Stel die area in die grid waar die prent moet wees */
 	display: block; /* Maak die prent 'n blok */
-	width: 40%; /* Gee die prent 'n wydte van 40% */
 	margin-left: auto; /* Laat die prent na die regterkant toe skuif */
 	margin-right: 10px; /* Stel die prent 10px weg van die regterkant */
 }
 
+body > footer > a > img {
+	width: 138px;
+	height: 138px;
+}
+
 body > footer > div.FooterKontak {
-	display: grid; /* Gee 'n display van grid */
+	display: flex; /* Gee 'n display van grid */
 	grid-area: kontak; /* Stel die area van die ouer grid */
-	grid-template-columns: 1fr 1fr; /* Gee twee kolomme wat dieselfde spasieering sal he */
-	grid-template-areas: "general sosiaal"; /* Stel die areas van die grid */
+	align-items: center;
 }
 
 .FooterKontak > div.General {
 	grid-area: general; /* Stel die area waar die elment moet wees */
-	display: grid; /* Gee 'n display van grid */
+	display: flex; /* Gee 'n display van grid */
+	flex-flow: column;
+	justify-content: center;
+	gap: 5px;
+	width: 50%;
+	overflow: auto;
 }
 
 .FooterKontak > div.General > div {
-	display: grid; /* Gee 'n display van grid */
-	grid-template-columns: 1fr 2fr; /* Maak twee kolomme van ration 1:2 */
-}
-
-.FooterKontak > div.General > div > img {
-	margin-left: auto; /* Laat die prent na die regterkant toe skuif */
-	margin-right: 10px; /* Stel die prent 10px weg van die regterkant af */
-	width: 40px; /* Gee die prent 'n max-wydte van 20% */
+	display: flex; /* Gee 'n display van grid */
+	align-items: center;
+	margin: 0px auto;
 }
 
 .FooterKontak > div.General > div > img {
 	display: block; /* Maak die prent 'n blok */
-	width: 40px; /* Gee die prent 'n wydte van 50px */
+	margin-right: 10px; /* Stel die prent 10px weg van die regterkant af */
+	width: 40px; /* Gee die prent 'n max-wydte van 20% */
+}
+
+.FooterKontak > div.General > div > a {
+	height: fit-content;
 }
 
 .FooterKontak > div.Sosiaal {
-	display: grid; /* Laat die display grid wees */
+	display: flex; /* Laat die display grid wees */
+	justify-content: space-evenly;
 	grid-area: sosiaal; /* Stel die grid area waar die element moet wees */
-	grid-template-columns: 1fr 1fr 1fr 1fr; /* Maak vier kolomme van ewe grootte */
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
-	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
+	width: 50%;
 }
 
 .FooterKontak > div.Sosiaal > div > a {
@@ -362,9 +654,54 @@ body > footer > div.FooterKontak {
 }
 
 body > footer > div.FooterCredits {
-	display: grid; /* Stel die display na grid */
+	display: flex; /* Stel die display na grid */
 	grid-area: credits; /* Stel die egrid area */
-	grid-template-columns: 1fr 1fr 1fr 1fr; /* Maak 4 kolomme van ewe grootte */
 	margin-top: 20px; /* Stel die boonste margin na 20px */
 	justify-items: center; /* Laat die items horizontaal in die middel wees */
+	justify-content: space-evenly;
+	gap: 10px;
+}
+
+@media only screen and (max-width: 650px) {
+	body > footer {
+		display: flex;
+		flex-flow: column;
+	}
+
+	body > footer > a {
+		display: flex;
+		margin: 10px 0px;
+		justify-content: center;
+	}
+
+	body > footer > div.FooterKontak {
+		flex-flow: column;
+	}
+
+	.FooterKontak > div.General {
+		margin: 10px 0px;
+	}
+
+	.FooterKontak > div.Sosiaal {
+		margin: 10px 0px;
+		width: 100%;
+	}
+
+	.FooterCredits {
+		flex-flow: column;
+		text-align: center;
+	}
+
+	body > footer hr {
+		display: block;
+		width: 100%;
+		height: 1px;
+	}
+}
+
+@media only screen and (max-width: 320px) {
+	.FooterKontak > div.Sosiaal {
+		flex-flow: row wrap;
+		gap: 10px;
+	}
 }

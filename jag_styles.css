@@ -1,9 +1,18 @@
 @charset "utf-8";
 
 .Hero img {
-	transform: scale(1.2) translateY(-120px) translateX(100px); /* Laat die prent 1.2 keer grooter wees, 120px boontoe transformeer en 100px regs transformeer */
+	transform: scale(1.2) /*translateY(-120px)*/ translateX(100px); /* Laat die prent 1.2 keer grooter wees, 120px boontoe transformeer en 100px regs transformeer */
+	object-position: 50% 30%;
 }
 
-.Hero h2, .Hero a {
-	bottom: 590px; /* Laat elemente 590px boontoe skuif van onder af */
+@media only screen and (max-width: 1300px) {
+	.Hero img {
+		transform: scale(1.2) /*translateY(-120px)*/ translateX(50px);
+	}
+}
+
+@media only screen and (max-width: 860px) {
+	.Hero img {
+		transform: scale(1) /*translateY(-120px)*/ translateX(0px);
+	}
 }

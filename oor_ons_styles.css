@@ -1,7 +1,8 @@
 @charset "utf-8";
 
 .Hero img {
-	transform: translateY(-120px); /* Laat die prent 120px boontoe transformeer */
+	/*transform: translateY(-120px); /* Laat die prent 120px boontoe transformeer */
+	object-position: 50% 27%;
 }
 
 .Hero h2, .Hero a {
@@ -18,8 +19,12 @@
 	background-color: hsl(40, 61%, 74%); /* Stel ligte geel agtergrond */
 }
 
-.OorOnsSeksie {
-	display: grid; /* Laat display grid wees */
-	grid-template-columns: 1fr 1fr; /* Maak 2 kolomme van ewe groote */
+.OorOnsSeksie, .OorOnsSeksieRegs {
+	display: flex; /* Laat display grid wees */
+	flex-flow: row wrap;
 	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
+}
+
+.OorOnsSeksieRegs {
+	flex-flow: row wrap-reverse;
 }

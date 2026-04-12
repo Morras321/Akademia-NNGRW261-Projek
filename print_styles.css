@@ -1,0 +1,92 @@
+@charset "utf-8";
+
+header, footer, img {
+	display: none;
+}
+
+.Hero img {
+	display: block;
+	width: 100%;
+}
+
+@page {
+	size: 8.5in 11in;
+	margin: 0.5in;
+}
+
+body > h1 {
+	page-break-after: avoid;
+}
+
+h1 {
+	font-size: 28pt;
+	line-height: 30pt;
+	margin: 0.3in 0in 0.2in;
+}
+
+h2 {
+	font-size: 20pt;
+	margin: 0.1in 0in 0.1in 0.3in;
+}
+
+h3 {
+	font-size: 15pt;
+	margin: 0.1in 0in 0.1in 0.3in;
+}
+
+p {
+	font-size: 12pt;
+	margin: 0.1in 0in 0.1in 0.3in;
+}
+
+ul {
+	list-style-type: disc;
+	margin-left: 0.5in;
+}
+
+a {
+	color: black;
+	text-decoration: none;
+}
+
+a::after {
+	content: " (" attr(href) ") ";
+	font-weight: bold;
+	word-wrap: break-word;
+}
+
+.Sosiaal a {
+	display: none;
+}
+
+table {
+	border-collapse: collapse;
+	overflow: scroll;
+	page-break-inside: avoid;
+}
+
+th, td {
+	border: 2px solid hsl(132, 43%, 12%);
+	padding: 5px;
+	vertical-align: top;
+	text-align: left;
+}
+
+caption {
+	caption-side: top;
+	text-align: left;
+	text-transform: uppercase; /* Maak elke letter 'n hoofletter */
+}
+
+form {
+	page-break-inside: avoid;
+}
+
+section {
+	page-break-inside: avoid;
+}
+
+p {
+	orphans: 3;
+	widows: 3;
+}

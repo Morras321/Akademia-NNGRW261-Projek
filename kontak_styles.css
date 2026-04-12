@@ -1,15 +1,13 @@
 @charset "utf-8";
 
 .Hero img {
-	transform: translateY(-250px); /* Laat die prent 250px boontoe transformeer */
+	/*transform: translateY(-250px); /* Laat die prent 250px boontoe transformeer */
+	object-position: 70% 50%;
 }
 
 .Kontak {
-	display: grid; /* Stel display na grid */
-	grid-template-columns: 1fr 1fr; /* Maak twee kolomme wat ewe groot is */
-	grid-template-rows: 1fr 50px; /* Maak twee rye een wat skaal met die bladsy se groote en een wat 50px bly */
-	grid-template-areas: "General Kaart" /* Maak grid areas */
-						 "General Sosiaal";
+	display: flex; /* Stel display na grid */
+	flex-flow: row wrap;
 	margin-bottom: 50px; /* Stel 'n bottom margin van 50px */
 }
 
@@ -21,9 +19,16 @@
 	width: 40px; /* Stel wydte na 40px */
 }
 
+.Kontak .Ander {
+	min-width: 630px;
+	max-width: 720px;
+	flex: 1 1 630px;
+}
+
 .Kontak .Kaart {
 	grid-area: Kaart; /* Stel grid area */
 	overflow: hidden; /* Steek oorvloei weg */
+	margin: 20px 0px;
 }
 
 .Kontak .Kaart img {
@@ -33,8 +38,8 @@
 
 .Kontak .Sosiaal {
 	grid-area: Sosiaal; /* Stel grid area */
-	display: grid; /* Stel display na grid */
-	grid-template-columns: repeat(4, 1fr); /* Maak 4 kolomme wat ewe groot is */
+	display: flex; /* Stel display na grid */
+	justify-content: space-evenly;
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
 	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
 }
@@ -66,13 +71,30 @@
 
 .Kontakvorm {
 	background: hsl(70, 25%, 69%); /* Stel die agtergrond na ligte groen */
-	display: grid; /* Stel display na grid */
+	display: flex; /* Stel display na grid */
+	flex-flow: column;
 	justify-content: center; /* Laat in lyn items horizontaal in die middel wees */
 	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
+	align-items: center;
 }
 
 .Kontakvorm > p {
-	width: 1000px; /* Gee 'n wydte van 1000px */
+	width: 90%; /* Gee 'n wydte van 1000px */
 	height: 400px; /* Gee 'n hoogte van 400px */
 	outline: 1px gray dashed; /* Gee 'n grys outline */
+}
+
+@media only screen and (max-width: 1275px) {
+	.Kontak {
+		justify-content: center;
+	}
+
+	.Kontak .Ander {
+		max-width: none;
+		min-width: auto;
+	}
+}
+
+@page {
+	
 }
