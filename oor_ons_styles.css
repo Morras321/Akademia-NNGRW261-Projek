@@ -1,8 +1,7 @@
 @charset "utf-8";
 
 .Hero img {
-	/*transform: translateY(-120px); /* Laat die prent 120px boontoe transformeer */
-	object-position: 50% 27%;
+	object-position: 50% 27%; /* Laat img horizontaal 50% wees en vertikaal 27% wees */
 }
 
 .Hero h2, .Hero a {
@@ -20,11 +19,11 @@
 }
 
 .OorOnsSeksie, .OorOnsSeksieRegs {
-	display: flex; /* Laat display grid wees */
-	flex-flow: row wrap;
+	display: flex; /* Laat display flex wees */
+	flex-flow: row wrap; /* Laat items langs mekaar wys en laat die items na 'n nuwe lyn wrap */
 	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
 }
 
 .OorOnsSeksieRegs {
-	flex-flow: row wrap-reverse;
+	flex-flow: row wrap-reverse; /* Laat items langs mekaar wys en laat die items na 'n nuwe lyn wrap in reverse */
 }

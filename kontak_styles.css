@@ -1,13 +1,12 @@
 @charset "utf-8";
 
 .Hero img {
-	/*transform: translateY(-250px); /* Laat die prent 250px boontoe transformeer */
-	object-position: 70% 50%;
+	object-position: 70% 50%; /* Laat img horizontaal 70% wees en vertikaal 50% wees */
 }
 
 .Kontak {
-	display: flex; /* Stel display na grid */
-	flex-flow: row wrap;
+	display: flex; /* Stel display na flex */
+	flex-flow: row wrap; /* Laat items langs mekaar wees en laat die items na 'n nuwe lyn wrap */
 	margin-bottom: 50px; /* Stel 'n bottom margin van 50px */
 }
 
@@ -20,15 +19,15 @@
 }
 
 .Kontak .Ander {
-	min-width: 630px;
-	max-width: 720px;
-	flex: 1 1 630px;
+	min-width: 630px; /* Stel minimum wydte na 630px */
+	max-width: 720px; /* Stel maximum wydte na 720px */
+	flex: 1 1 630px; /* Stel flex-grow na 1, flex-shrink na 1 en flex-basis na 630px */
 }
 
 .Kontak .Kaart {
 	grid-area: Kaart; /* Stel grid area */
 	overflow: hidden; /* Steek oorvloei weg */
-	margin: 20px 0px;
+	margin: 20px 0px; /* Stel margin na 20px bo en onder en 0px links en regs */
 }
 
 .Kontak .Kaart img {
@@ -38,8 +37,8 @@
 
 .Kontak .Sosiaal {
 	grid-area: Sosiaal; /* Stel grid area */
-	display: flex; /* Stel display na grid */
-	justify-content: space-evenly;
+	display: flex; /* Stel display na flex */
+	justify-content: space-evenly; /* Laat content horizontaal eweredig gespasieer wees */
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
 	justify-items: center; /* Laat die elmente binne horizontaal in die middel wees */
 }
@@ -71,11 +70,11 @@
 
 .Kontakvorm {
 	background: hsl(70, 25%, 69%); /* Stel die agtergrond na ligte groen */
-	display: flex; /* Stel display na grid */
-	flex-flow: column;
+	display: flex; /* Stel display na flex */
+	flex-flow: column; /* Laat items onder mekaar wees */
 	justify-content: center; /* Laat in lyn items horizontaal in die middel wees */
 	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
-	align-items: center;
+	align-items: center; /* Laat items vertikaal in die middel wees */
 }
 
 .Kontakvorm > p {
@@ -84,17 +83,14 @@
 	outline: 1px gray dashed; /* Gee 'n grys outline */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 860px of minder het */
 @media only screen and (max-width: 1275px) {
 	.Kontak {
-		justify-content: center;
+		justify-content: center; /* Laat in lyn items horizontaal in die middel wees */
 	}
 
 	.Kontak .Ander {
-		max-width: none;
-		min-width: auto;
+		max-width: none; /* Stel maximum wydte na niks */
+		min-width: auto; /* Stel minimum wydte na auto */
 	}
-}
-
-@page {
-	
 }

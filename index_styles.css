@@ -1,8 +1,7 @@
 @charset "utf-8";
 
 .Hero img {
-	/*transform: translateY(-170px); /* Laat die prent 170px boontoe transformeer */
-	object-position: 70% 50%;
+	object-position: 70% 50%; /* Laat img horizontaal 70% wees en vertikaal 50% wees */
 }
 
 /* Getuienisse Styles */
@@ -54,7 +53,7 @@
 	width: 325px; /* Stel 'n wydte van 325px vir elke getuienis */
 	height: auto; /* Stel die hoogte na auto */
 	color: hsl(40, 61%, 74%); /* Stel die teks kleur na ligte geel */
-	align-content: end;
+	align-content: end; /* Laat content vertikaal aan die einde wees */
 }
 
 .Getuienis > p {
@@ -89,31 +88,35 @@
 	font-weight: bold; /* Maak dit bold */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 1120px of minder het */
 @media only screen and (max-width: 1120px) {
 	.Getuienis {
-		width: 225px;
+		width: 225px; /* Stel wydte na 225px */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 785px of minder het */
 @media only screen and (max-width: 785px) {
 	.Getuienis {
-		width: 125px;
+		width: 125px; /* Stel wydte na 125px */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 550px of minder het */
 @media only screen and (max-width: 550px) {
 	.GetuienisHouer {
-		flex-flow: column;
-		align-items: center;
+		flex-direction: column; /* Laat items onder mekaar wees */
+		align-items: center; /* Laat items vertikaal in die middel wees */
 	}
 
 	.Getuienis {
-		width: 325px;
+		width: 325px; /* Stel wydte na 325px */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 400px of minder het */
 @media only screen and (max-width: 400px) {
 	.Getuienis {
-		width: 100%;
+		width: 100%; /* Stel wydte na 100% */
 	}
 }

@@ -1,9 +1,14 @@
 @charset "utf-8";
 
 /* General */
+/*==============================================*/
 * {
 	font: normal normal normal 1.1em / normal Arial, Helvetica, sans-serif; /* Stel 'n default font vir alles aan */
 	color: rgb(51, 51, 51); /* Stel die teks kleur na donker grys */
+}
+
+html {
+	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond kleur na beige */
 }
 
 a {
@@ -50,11 +55,18 @@ img {
 	width: 100%; /* Gee elke prent die wydte van 100% */
 }
 
-/* Main */
-html {
-	background-color: hsl(41, 76%, 92%); /* Stel die agtergrond kleur na beige */
+/* Om nuwe dele op die blad aan te dui */
+body > h1 {
+	width: 100%; /* Stel die wydte na 100% */
+	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
+	color: white; /* Maak die teks kleur wit */
+	padding: 20px 0px; /* Stel die bo en onder padding 20px en links en regs padding 0px */
+	text-align: center; /* Laat die teks in die middel wees */
 }
+/*==============================================*/
 
+/* Knoppie Styles */
+/*==============================================*/
 .button {
 	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
 	color: white; /* Maak die teks kleur wit */
@@ -74,9 +86,10 @@ html {
 	background-color: hsl(34, 58%, 42%); /* Maak die agtergrond goud */
 	box-shadow: 0px 0px 10px hsl(34, 58%, 42%); /* Gee 'n goue skaduwee */
 }
+/*==============================================*/
 
 /* Beskrywing Styles */
-
+/*==============================================*/
 .Beskrywing {
 	margin: 50px 0px; /* Gee 50px spasie bo en onder */
 }
@@ -146,9 +159,10 @@ html {
 		grid-template-columns: 100px 100px; /* Stel die grid se kolom groottes wanneer die skerm 430 en minder pixels is */
 	}
 }
+/*==============================================*/
 
 /* Pryslys Styles */
-
+/*==============================================*/
 .Pryslys {
 	background: hsl(70, 25%, 69%); /* Stel agtergrond na ligte groen */
 	display: flex; /* Stel display na flex */
@@ -157,9 +171,10 @@ html {
 	padding: 50px 0px; /* Gee 'n padding bo en onder van 50px */
 	align-items: center; /* Laat die items binne in in die middel vertikaal wys */
 }
+/*==============================================*/
 
 /* Tabel Styles */
-
+/*==============================================*/
 .tableContainer {
 	width: 80%; /* Stel wydte na 80% */
 	overflow-x: auto; /* Laat horizontale oorvloei automaties na scroll toe verander as die skerm te klein word */
@@ -210,9 +225,10 @@ thead {
 thead th {
 	padding: 15px 0px; /* Stel die boonste en onderste padding na 15px en die linker en regter padding na 0px */
 }
+/*==============================================*/
 
 /* Form Styles */
-
+/*==============================================*/
 .formHead {
 	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
 	display: flex; /* Laat die display flex wees */
@@ -314,17 +330,10 @@ input:focus:valid {
 input:focus:invalid {
 	background: rgb(255, 232, 233); /* Stel die agtergrond kleur wanneer daar op een van die teks input tipes gedruk word en die teks volg nie die form se reels nie */
 }
-
-/* Om nuwe dele op die blad aan te dui */
-body > h1 {
-	width: 100%; /* Stel die wydte na 100% */
-	background-color: hsl(132, 43%, 12%); /* Maak die agtergrond kleur groen */
-	color: white; /* Maak die teks kleur wit */
-	padding: 20px 0px; /* Stel die bo en onder padding 20px en links en regs padding 0px */
-	text-align: center; /* Laat die teks in die middel wees */
-}
+/*==============================================*/
 
 /* Navigasie Styles */
+/*==============================================*/
 body > header {
 	display: grid; /* Laat die hele header element 'n grid wees */
 	grid-template-columns: 1fr 2fr; /* Maak twee kolomme. Die tweede kolom is 2 keer grooter as die eerste een */
@@ -342,22 +351,22 @@ body > header > a > img{ /* Logo prent */
 }
 
 a#navicon {
-	display: none;
+	display: none; /* Steek die mobiele burger-select knoppie weg */
 }
 
 a#navicon > img {
-	width: auto;
+	width: auto; /* Stel die wydte na auto */
 }
 
 body > header > nav {
-	height: auto;
+	height: auto; /* Stel die hoogte na auto */
 }
 
 body > header > nav > ul {
-	width: 100%;
-	display: flex;
-	justify-content: space-evenly;
-	align-items: center;
+	width: 100%; /* Stel die wydte na 100% */
+	display: flex; /* Stel die display na flex */
+	justify-content: space-evenly; /* Spasieer items eweredig horizontaal */
+	align-items: center; /* Spasieer items vertikaal in die middel */
 	list-style-type: none; /* Wat die default kolle weg van die ul */
 	height: 100%; /* Maak die hoogte so groot soos die grid ry sin */
 	align-content: center; /* Laat die li elemente vertikaal in die middel wees */
@@ -366,7 +375,6 @@ body > header > nav > ul {
 body > header > nav > ul > li {
 	display: block; /* Laat elke li element 'n blok wees */
 	float: left; /* Maak dat hulle langs mekaar wys */
-	/*width: 20%; /* Daar is 5 li elemente so die breedte moet 20% wees vir hulle om reg gespasieer te wees */
 }
 
 body > header > nav > ul > li a {
@@ -380,63 +388,66 @@ body > header > nav > ul > li > ul {
 
 body > header > nav > ul > li:hover > ul {
 	display: block; /* Laat die submenu wys wanneer daar gehover word */
-	position: absolute;
-	z-index: 1;
-	margin-left: 0px;
-	background: hsl(132, 43%, 12%);
-	width: 100px;
+	position: absolute; /* Stel position na absolute */
+	z-index: 1; /* Laat die ul booor alles wys */
+	margin-left: 0px; /* Stel linker margin na 0px */
+	background: hsl(132, 43%, 12%); /* Stel agtergrond kleur */
+	width: 100px; /* Stel wydte na 100px */
 }
 
 body > header > nav > ul > li > ul > li {
 	margin: 5px 0px; /* Gee die submenu items 5px margin bo en onder en geen margin links en regs */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 650px of minder het */
 @media only screen and (max-width: 650px) {
 	body > header {
-		display: flex;
-		flex-flow: column;
+		display: flex; /* Stel display na flex */
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
 	}
 
 	body > header > a {
-		display: flex;
-		justify-content: center;
+		display: flex; /* Stel display na flex */
+		justify-content: center; /* Stel content horizontaal in die middel  */
 	}
 
 	body > header > a > img {
-		padding: 10px;
-		height: 138px;
+		padding: 10px; /* Stel padding van 10px */
+		height: 138px; /* Stel height van 138px */
 	}
 
 	body > header > nav {
-		display: flex;
-		flex-flow: column;
-		align-content: space-evenly;
+		display: flex; /* Stel display na flex */
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
+		align-content: space-evenly; /* Stel content vertikaal in die middel  */
 	}
 	
 	a#navicon {
-		display: block;
+		display: block; /* Stel display na blok */
 	}
 
 	body > header > nav > ul {
-		display: none;
+		display: none; /* Stel display na niks */
 	}
 
 	a#navicon:hover+ul, body > header > nav > ul:hover {
-		display: flex;
-		flex-flow: column;
-		gap: 10px;
-		padding: 10px 0px;
+		display: flex; /* Stel display na flex */
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
+		gap: 10px; /* Gee 'n spasie van 10px tussen elke item binne die flexbox */
+		padding: 10px 0px; /* Gee 'n padding van 10px bo en onder en 0px links en regs */
 	}
 }
+/*==============================================*/
 
 /* Hero Styles */
+/*==============================================*/
 .Hero {
 	height: 570px; /* Maak die hoogte van die voorblad prent seksie dat dit tot by die onderkant van die skerm kom */
 	overflow: hidden; /* Steek enige oorvloei van die seksie weg */
 }
 
 .Hero img {
-	object-fit: cover;
+	object-fit: cover; /* Stel img proporsioneel reg sodat dit die houer heeltemal bevat */
 	height: 100%; /* Stel die hoogte van die prent da die aspekverhouding gehou word. Die prent sal waarskynlik oorvloei, maar dis hoekom ons overflow-hidden het */
 }
 
@@ -471,35 +482,37 @@ body > header > nav > ul > li > ul > li {
 	gap: 10px; /* Gee 'n gapping van 10px tussen elke item */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 350px of minder het */
 @media only screen and (max-width: 350px) {
 	.Hero a {
-		width: 200px;
+		width: 200px; /* Stel wydte na 200px */
 	}
 }
+/*==============================================*/
 
 /* Kaarte Styles */
+/*==============================================*/
 .KaartHouer {
 	display: flex; /* Gee die kaarte seksie 'n display van grid */
-	flex-flow: row wrap;
-	justify-content: space-evenly;
-	align-content: space-evenly;
-	align-items: center;
-	gap: 10px;
+	flex-flow: row wrap; /* Laat die items binne in ondermekaar wys en as daar 'n oorvloei is laat die items wrap na 'n nuwe lyn */
+	justify-content: space-evenly; /* Laat items horizontaal eweredig gespasieer wees */
+	align-content: space-evenly; /* Laat content vertikaal eweredig gespasieer wees */
+	align-items: center; /* Laat items vertikaal in die middel gespasieer wees */
+	gap: 10px; /* Gee 'n spasie van 10px  */
 	margin: 50px 50px; /* Gee 'n bo en onder margin van 50px en 'n liks en regs spasie van 10% */
 	min-height: 500px; /* Stel die hoogte van die seksie na 500px */
 }
 
 .kaart {
-	flex: 0 0 325px;
-	width: 325px;
-	/*height: 500px; /* Stel die hoogte na auto */
+	flex: 0 0 325px; /* Stel flex-grow na 0, flex-shrink na 0 en flex-basis na 325px */
+	width: 325px; /* Stel wydte na 325px */
 	border: 4px solid hsl(40, 61%, 74%); /* Gee 'n ligte geel border vir elke kaart van 4px */
 	border-radius: 10px; /* Maak die kante van die kaart rond */
 	display: flex; /* Gee die kaart 'n display van grid */
-	flex-flow: column;
+	flex-direction: column; /* Laat die items binne in ondermekaar wys */
 	justify-items: center; /* Sit elke item in die kaart horizontaal in die middel */
 	align-items: center; /* Sit elke item in die kaart vertikaal in die middel */
-	margin: 0px 10px;
+	margin: 0px 10px; /* Gee 'n margin van 0px bo en onder en 10px links en regs */
 }
 
 .kaart:hover {
@@ -507,7 +520,7 @@ body > header > nav > ul > li > ul > li {
 }
 
 .minHeightKaart {
-	min-height: 500px;
+	min-height: 500px; /* Stel minimum hoogte na 500px */
 }
 
 .kaart > * {
@@ -529,7 +542,7 @@ body > header > nav > ul > li > ul > li {
 	width: 80%; /* Gee elke beskrywing van die kaart 'n wydte van 80% */
 	text-align: center; /* Laat die teks in die middel wees */
 	height: fit-content; /* Stel die hoogte van die p na 100% */
-	margin: auto 0px;
+	margin: auto 0px; /* Gee 'n margin van auto bo en onder en 0px links en regs */
 }
 
 .kaart > ul {
@@ -544,31 +557,36 @@ body > header > nav > ul > li > ul > li {
 	background-color: hsl(34, 58%, 42%); /* Maak agtergrond goud op hover */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 470px of minder het */
 @media only screen and (max-width: 470px) {
 	.KaartHouer {
-		margin: 50px 20px;
+		margin: 50px 20px; /* Gee 'n margin van 50px bo en onder en 20px links en regs */
 	}
 
 	.kaart {
-		flex: 1 1;
+		flex: 1 1; /* Stel flex-grow en flex-shrink na 1 */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 400px of minder het */
 @media only screen and (max-width: 400px) {
 	.Pryslys .button {
-		font-size: 0.7em;
+		font-size: 0.7em; /* Stel font-size na 0.7em */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 330px of minder het */
 @media only screen and (max-width: 330px) {
 	.button {
-		width: 100px;
+		width: 100px; /* Stel wydte na 100px */
 	}
 }
+/*==============================================*/
 
 /* Footer Styles */
+/*==============================================*/
 body > footer hr {
-	display: none;
+	display: none; /* Stel displat na niks */
 }
 
 body > footer {
@@ -588,30 +606,30 @@ body > footer > a {
 }
 
 body > footer > a > img {
-	width: 138px;
-	height: 138px;
+	width: 138px; /* Stel wydte na 138px */
+	height: 138px; /* Stel hoogte na 138px */
 }
 
 body > footer > div.FooterKontak {
 	display: flex; /* Gee 'n display van grid */
 	grid-area: kontak; /* Stel die area van die ouer grid */
-	align-items: center;
+	align-items: center; /* Laat items vertikaal in die middel wees */
 }
 
 .FooterKontak > div.General {
 	grid-area: general; /* Stel die area waar die elment moet wees */
 	display: flex; /* Gee 'n display van grid */
-	flex-flow: column;
-	justify-content: center;
-	gap: 5px;
-	width: 50%;
-	overflow: auto;
+	flex-direction: column; /* Laat die items binne in ondermekaar wys */
+	justify-content: center; /* Laat content horizontaal in die middel wees */
+	gap: 5px; /* Gee 'n spasie van 5px tussen elke item */
+	width: 50%; /* Gee 'n wydte van 50% */
+	overflow: auto; /* Laat oorvloei scroll word as die skerm te klein word */
 }
 
 .FooterKontak > div.General > div {
 	display: flex; /* Gee 'n display van grid */
-	align-items: center;
-	margin: 0px auto;
+	align-items: center; /* Laat items vertikaal in die middel wees */
+	margin: 0px auto; /* Gee 'n margin van 0px bo en onder en auto links en regs */
 }
 
 .FooterKontak > div.General > div > img {
@@ -621,15 +639,15 @@ body > footer > div.FooterKontak {
 }
 
 .FooterKontak > div.General > div > a {
-	height: fit-content;
+	height: fit-content; /* Laat die hoogte van die a so groot soos die content binnein */
 }
 
 .FooterKontak > div.Sosiaal {
 	display: flex; /* Laat die display grid wees */
-	justify-content: space-evenly;
+	justify-content: space-evenly; /* Laat items horizontaal eweredig gespasieer wees */
 	grid-area: sosiaal; /* Stel die grid area waar die element moet wees */
 	align-items: center; /* Laat die items binne vertikaal in die middel wees */
-	width: 50%;
+	width: 50%; /* Stel wydte na 50% */
 }
 
 .FooterKontak > div.Sosiaal > div > a {
@@ -658,50 +676,53 @@ body > footer > div.FooterCredits {
 	grid-area: credits; /* Stel die egrid area */
 	margin-top: 20px; /* Stel die boonste margin na 20px */
 	justify-items: center; /* Laat die items horizontaal in die middel wees */
-	justify-content: space-evenly;
-	gap: 10px;
+	justify-content: space-evenly; /* Laat items horizontaal eweredig gespasieer wees */
+	gap: 10px; /* Gee 'n spasie van 10px tussen elke item */
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 650px of minder het */
 @media only screen and (max-width: 650px) {
 	body > footer {
-		display: flex;
-		flex-flow: column;
+		display: flex; /* Stel die display na grid */
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
 	}
 
 	body > footer > a {
-		display: flex;
-		margin: 10px 0px;
-		justify-content: center;
+		display: flex; /* Stel die display na grid */
+		margin: 10px 0px; /* Gee 'n margin van 10px bo en onder en 0px links en regs */
+		justify-content: center; /* Laat items horizontaal in die middel wees */
 	}
 
 	body > footer > div.FooterKontak {
-		flex-flow: column;
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
 	}
 
 	.FooterKontak > div.General {
-		margin: 10px 0px;
+		margin: 10px 0px; /* Gee 'n margin van 10px bo en onder en 0px links en regs */
 	}
 
 	.FooterKontak > div.Sosiaal {
-		margin: 10px 0px;
-		width: 100%;
+		margin: 10px 0px; /* Gee 'n margin van 10px bo en onder en 0px links en regs */
+		width: 100%; /* Stel wydte na 100% */
 	}
 
 	.FooterCredits {
-		flex-flow: column;
-		text-align: center;
+		flex-direction: column; /* Laat die items binne in ondermekaar wys */
+		text-align: center; /* Laat teks in die middel wees */
 	}
 
 	body > footer hr {
-		display: block;
-		width: 100%;
-		height: 1px;
+		display: block; /* Stel display na blok */
+		width: 100%; /* Stel wydte na 100% */
+		height: 1px; /* Stel hoogte na 1px */
 	}
 }
 
+/* Laat hierdie css net gebruik word as die skerm 'n groote van 650px of minder het */
 @media only screen and (max-width: 320px) {
 	.FooterKontak > div.Sosiaal {
-		flex-flow: row wrap;
-		gap: 10px;
+		flex-flow: row wrap; /* Laat die items binne in langs mekaar wys en as daar 'n oorvloei is laat die items wrap na 'n nuwe lyn */
+		gap: 10px; /* Gee 'n spasie van 10px tussen elke item */
 	}
 }
+/*==============================================*/

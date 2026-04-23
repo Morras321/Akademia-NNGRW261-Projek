@@ -1,8 +1,7 @@
 @charset "utf-8";
 
 .Hero img {
-	/*transform: translateY(-200px); /* Laat die prent 200px boontoe transformeer */
-	object-position: 55% 35%;
+	object-position: 55% 35%; /* Laat img horizontaal 55% wees en vertikaal 35% wees */
 }
 
 .Hero a:hover {

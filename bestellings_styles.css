@@ -1,6 +1,5 @@
 @charset "utf-8";
 
 .Hero img {
-	/*transform: translateY(-350px); /* Laat die prent 350px boontoe transformeer */
-	object-position: 40% 88%;
+	object-position: 40% 88%; /* Laat img horizontaal 40% wees en vertikaal 88% wees */
 }

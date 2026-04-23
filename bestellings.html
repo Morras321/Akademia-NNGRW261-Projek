@@ -9,8 +9,9 @@
 	Filename: bestellings.html
 -->
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!--Stel die viewport se wydte na die toestel se wydte met 'n aanvanklike grote van 1-->
 	<title>Leeuspoor Bestellings</title>
+	<!--Css Styles vir verskillende media tipes-->
 	<link rel="stylesheet" href="reset.css" media="all">
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="bestellings_styles.css" media="screen">
@@ -23,6 +24,7 @@
 		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
 		<!--Navigasie-->
 		<nav>
+			<!--Hamburger Dropsdown vir mobiele toestelle-->
 			<a id="navicon" href="#">
 				<img src="Icons/navicon.png" alt="navicon">
 			</a>
@@ -45,7 +47,7 @@
 
 	<!--Hero-Seksie-->
 	<section class="Hero">
-		<!--Wydverspreide beeld-->
+		<!--Wydverspreide (Hero) beeld-->
 		<img src="https://images.unsplash.com/photo-1692970502570-3c2802c1e4b5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bestellings Image">
 		<h2>
 			Van Die Veld tot Jou Tafel
@@ -70,8 +72,8 @@
 	<!--Bestellings Pryslys-->
 	<h1>Pryslys</h1>
 	<section class="Pryslys">
-		<!--Soektog Funksie-->
-		<form action="produkSoekVorm" action="http://www.example.com/leeuspoor/soekvorm" method="post">
+		<!--Soektog Form-->
+		<form id="produkSoekVorm" action="http://www.example.com/leeuspoor/soekvorm" method="post">
 			<div class="formHead">
 				<h2>Soek vir 'n spesifieke item</h2>
 			</div>
@@ -98,16 +100,17 @@
 			</div>
 		</form>
 
-		<br>
+		<br> <!--Wit Spasie-->
 
+		<!--Produkte Tabel-->
 		<div class="tableContainer">
 			<table>
 				<caption>Produkte</caption>
-				<colgroup>
+				<colgroup> <!--4 Kollome-->
 					<col id="eersteKol" />
-					<col id="anderKols" span="4" />
+					<col id="anderKols" span="3" />
 				</colgroup>
-				<thead>
+				<thead> <!--Tabel Headings-->
 					<tr>
 						<th rowspan="2">Produk</th>
 						<th rowspan="2">Prysrange (ZAR)</th>
@@ -116,7 +119,7 @@
 					</tr>
 				</thead>
 				<tbody>
-					<tr>
+					<tr><!--Sub Kategorie wat oor alle kollome strek-->
 						<th colspan="4" class="subCategory">PlaasProdukte</th>
 					</tr>
 					<tr>
@@ -217,8 +220,9 @@
 			</table>
 		</div>
 
-		<br>
+		<br> <!--Wit Spasie-->
 		
+		<!--Bestellings Form-->
 		<form id="bestellingsForm" action="http://www.example.com/leeuspoor/bestellingvorm" method="post">
 			<div class="formHead">
 				<h2>Plaas Jou Bestelling</h2>
@@ -258,7 +262,7 @@
 				<legend>Produk Besonderhede</legend>
 				<div class="formRow">
 					<label for="produksoorte">Produk Keuse</label> <!--Kan net een produk per bestelling maak-->
-					<select name="tipeProduksoorte" id="produksoorte" size="1"> <!--Moet net produkte wys wat meer as 0 items oor het-->
+					<select name="tipeProduksoorte" id="produksoorte" size="1"> <!--Moet lateraan net produkte wys wat meer as 0 items oor het-->
 						<option value="biltong">🦌Biltong Pakket (1kg)</option>
 						<option value="droewors">🦌Droëwors Pakket (1kg)</option>
 						<option value="geskenk">🦌Geskenkpakket</option>

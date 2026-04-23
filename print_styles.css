@@ -1,23 +1,31 @@
 @charset "utf-8";
 
-header, footer, img {
+/* Ek het die comments in hierdie file bietjie anders gedoen as in die ander. Ek het 'n meer algemene beskrywing gegee van wat elke deel doen, omdat ek in ander files (soos base_styles.css) klaar gewys het dat ek weet wat elke lyntjie doen. Enige nuwe css het ek uitgelig */
+
+/* Verwyder enige onnodige elemente */
+header, footer, img, .Hero h2, .Hero a, .Sosiaal a {
 	display: none;
 }
 
+/* Laat die Hero prent reg wys */
 .Hero img {
 	display: block;
 	width: 100%;
 }
 
+/* Stel die print papier na 'n sekere grootte */
 @page {
 	size: 8.5in 11in;
 	margin: 0.5in;
 }
 
+/* Laat die papier nie oorgaan na 'n nuwe papier net na 'n h1 nie */
 body > h1 {
 	page-break-after: avoid;
 }
 
+/* Stel headers en paragrawe se grootte en wit spasie rondom */
+/*==============================================*/
 h1 {
 	font-size: 28pt;
 	line-height: 30pt;
@@ -38,12 +46,16 @@ p {
 	font-size: 12pt;
 	margin: 0.1in 0in 0.1in 0.3in;
 }
+/*==============================================*/
 
+/* Laat 'n lys punte (discs) he aan die begin, inplaas van prentjies */
 ul {
 	list-style-type: disc;
 	margin-left: 0.5in;
 }
 
+/* Verander links dat hulle eerder die volle url in hakkies wys */
+/*==============================================*/
 a {
 	color: black;
 	text-decoration: none;
@@ -54,17 +66,16 @@ a::after {
 	font-weight: bold;
 	word-wrap: break-word;
 }
+/*==============================================*/
 
-.Sosiaal a {
-	display: none;
-}
-
+/* Laat tabel se borders in mekaar "collapse" en laat die papier nie oorgaan na 'n nuwe een binne die tabel nie */
 table {
 	border-collapse: collapse;
 	overflow: scroll;
 	page-break-inside: avoid;
 }
 
+/* Laat elke element van die tabel mooi lyk */
 th, td {
 	border: 2px solid hsl(132, 43%, 12%);
 	padding: 5px;
@@ -72,20 +83,27 @@ th, td {
 	text-align: left;
 }
 
+/* Laat tabel se caption boaan en aan die linker kant van die tabel wees */
 caption {
 	caption-side: top;
 	text-align: left;
-	text-transform: uppercase; /* Maak elke letter 'n hoofletter */
+	text-transform: uppercase;
 }
 
+/* Laat die papier nie oorgaan na 'n nuwe een binne die form nie */
 form {
 	page-break-inside: avoid;
 }
 
+/* Laat die papier nie oorgaan na 'n nuwe een binne 'n section' nie */
 section {
 	page-break-inside: avoid;
 }
 
+/*
+	orphans stel die minimum hoeveelheid lyne wat die paragraaf moet he aan die onderkant voor die papier na 'n nuwe een oorslaan
+	widows stel die minimum hoeveelheid lyne wat die paragraaf moet he aan die bokant nadat die papier na 'n nuwe een oorslaan
+*/
 p {
 	orphans: 3;
 	widows: 3;
