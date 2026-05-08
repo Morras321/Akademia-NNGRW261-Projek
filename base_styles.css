@@ -79,6 +79,7 @@ body > h1 {
 	text-transform: uppercase; /* Maak die teks alles hoofletters */
 	text-align: center; /* Laat al die teks in die middel wees */
 	align-content: center; /* Laat dinge in die lyn vertikaal in die middel wees */
+	transition: box-shadow 0.2s linear; /* Transition box-shadow */
 }
 
 .button:hover {
@@ -134,6 +135,7 @@ body > h1 {
 
 .PrenteGrid > img {
 	height: 100%; /* Stel hoogte na 100% */
+	transition: filter 0.5s ease-in-out; /* Transition die brightness filter oor 0.5 sekondes */
 }
 
 .PrenteGrid > img:hover {
@@ -186,6 +188,7 @@ table {
 	overflow: scroll; /* Laat die oorvloei van die tabel na scroll toe gaan */
 	font-size: 0.8em; /* Stel teks groote na 0.8em */
 	margin: 0px auto; /* Stel boonste en onderste margin na 0px en linker en regter na auto */
+	background-color: hsl(41, 76%, 92%); /* Stel agtergrond kleur */
 }
 
 th, td {
@@ -224,6 +227,10 @@ thead {
 
 thead th {
 	padding: 15px 0px; /* Stel die boonste en onderste padding na 15px en die linker en regter padding na 0px */
+}
+
+tbody {
+	border: 2px solid hsl(132, 43%, 12%); /* Gee 'n border om die tabel se body */
 }
 /*==============================================*/
 
@@ -469,6 +476,7 @@ body > header > nav > ul > li > ul > li {
 	/* Beweeg p na regte plek */
 	bottom: 350px; /* Laat die element 750px bo sy initial onderste deel wees */
 	left: 20px; /* Laat die element 20px weg van sy initial linkerkant af wees */
+	transition: background 0.5s linear; /* Transition agtergrond kleur oor 0.5 sekondes */
 }
 
 .Hero a:hover {
@@ -513,6 +521,7 @@ body > header > nav > ul > li > ul > li {
 	justify-items: center; /* Sit elke item in die kaart horizontaal in die middel */
 	align-items: center; /* Sit elke item in die kaart vertikaal in die middel */
 	margin: 0px 10px; /* Gee 'n margin van 0px bo en onder en 10px links en regs */
+	transition: box-shadow 0.3s linear; /* Transition box-shadow oor 0.3 sekondes */
 }
 
 .kaart:hover {
@@ -553,7 +562,7 @@ body > header > nav > ul > li > ul > li {
 	background-color: hsl(40, 61%, 74%); /* Maak agtergrond ligte geel */
 }
 
-.kaart .button:hover {
+.kaart .button:hover, .kaart .button:active {
 	background-color: hsl(34, 58%, 42%); /* Maak agtergrond goud op hover */
 }
 

@@ -16,6 +16,9 @@
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="jag_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
+	<script src="base_functions.js" defer></script>
+	<script src="table_data.js" defer></script>
+	<script src="jag_main.js" defer></script>
 </head>
 
 <body>
@@ -95,70 +98,8 @@
 						<th>Seisoen Beskikbaarheid</th>
 					</tr>
 				</thead>
-				<tbody>
-					<tr>
-						<th>Impala</th>
-						<td>25 - 30 kg</td>
-						<td>R4,500 – R6,000</td>
-						<td>Gewild vir beginners. Dis 'n volop en ligter jagervaring.</td>
-						<td>Heeljaar</td>
-					</tr>
-					<tr>
-						<th>Blesbok</th>
-						<td>30 – 35 kg</td>
-						<td>R5,000 – R7,500</td>
-						<td>Sterk en gesogte vleis, ideaal vir middelvlak jagters</td>
-						<td>Heeljaar</td>
-					</tr>
-					<tr>
-						<th>Springbok</th>
-						<td>20 – 25 kg</td>
-						<td>R3,500 – R5,000</td>
-						<td>Klein en vinnig met uitstekende biltongvleis.</td>
-						<td>Heeljaar</td>
-					</tr>
-					<tr>
-						<th>Kudu</th>
-						<td>60 – 80 kg</td>
-						<td>R12,000 – R18,000</td>
-						<td>Groot wild en mooi horings. Baie vleis.</td>
-						<td>Mei - September</td>
-					</tr>
-					<tr>
-						<th>Nyala</th>
-						<td>40 – 50 kg</td>
-						<td>R9,000 – R14,000</td>
-						<td>Eksklusief en gesog. Het 'n pragtige vel en goeie vleis.</td>
-						<td>Heeljaar</td>
-					</tr>
-					<tr>
-						<th>Gemsbok</th>
-						<td>70 – 90 kg</td>
-						<td>R15,000 – R22,000</td>
-						<td>Groot en kragtig. Dis 'n uitstekende jagervaring en hoë vleisopbrengs.</td>
-						<td>April - Augustus</td>
-					</tr>
-					<tr>
-						<th>Hartebees</th>
-						<td>50 – 60 kg</td>
-						<td>R10,000 – R15,000</td>
-						<td>Sterk en vinnige bok. Hy's uitdagend en gewild onder ervare jagters.</td>
-						<td>Mei – Oktober</td>
-					</tr>
-					<tr>
-						<th>Eland</th>
-						<td>120 – 150 kg</td>
-						<td>R20,000 – R30,000</td>
-						<td>Die grootste boksoort. Bring enorme vleisopbrengs en indrukwekkende jagervaring.</td>
-						<td>Junie – September</td>
-					</tr>
-					<tr>
-						<th>Waterbok</th>
-						<td>70 – 85 kg</td>
-						<td>R14,000 – R20,000</td>
-						<td>Bekend vir sappige vleis. Hy hou van waterige gebiede, uitdagend om te jag.</td>
-						<td>Mei – September</td>
-					</tr>
+				<tbody id="jagRye">
+					<!--Rye word met js gevul-->
 				</tbody>
 				<tfoot></tfoot>
 			</table>
@@ -188,7 +129,7 @@
 					</div>
 					<div class="formRow">
 						<label for="foon">Foon Nommer</label>
-						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" />
+						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="\d{10}|(\(\d{3}\)\s*)?\d{3}[\s\-]?\d{4}" />
 					</div>
 				</div>
 				<div class="formRow">
@@ -211,21 +152,13 @@
 				<div class="formRow">
 					<label for="boksoorte">Boksoorte</label>
 					<select name="tipeBoksoorte" id="boksoorte" size="1" multiple>
-						<option value="impala">Impala</option>
-						<option value="blesbok">Blesbok</option>
-						<option value="springbok">Springbok</option>
-						<option value="kudu">Kudu</option>
-						<option value="nyala">Nyala</option>
-						<option value="gemsbok">Gemsbok</option>
-						<option value="hartebees">Hartebees</option>
-						<option value="eland">Eland</option>
-						<option value="waterbok">Waterbok</option>
+						<!--options word met js gevul-->
 					</select>
 				</div>
 				<div class="formColumn">
 					<div class="formRow">
 						<label for="begin">Begin Datum*</label>
-						<input name="beginDatum" id="begin" type="date" required />
+						<input name="beginDatum" id="begin" type="date" required onchange="stelDatumEindMin(this, 'eind')" /> <!--Stel eind datum min wanneer begin datum verander-->
 					</div>
 					<div class="formRow">
 						<label for="eind">Eind Datum*</label>

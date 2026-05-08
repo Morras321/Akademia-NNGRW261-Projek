@@ -3,3 +3,10 @@
 .Hero img {
 	object-position: 40% 88%; /* Laat img horizontaal 40% wees en vertikaal 88% wees */
 }
+
+.error {
+	color: red; /* Stel kleur na rooi */
+	width: fit-content; /* Laat die wydte so groot soos die teks binne in wees */
+	justify-self: center; /* Laat self in die middel vertoon */
+	padding: 10px; /* Gee 'n padding van 10px */
+}

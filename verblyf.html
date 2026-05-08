@@ -16,6 +16,10 @@
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="verblyf_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
+	<script src="base_functions.js" defer></script>
+	<script src="table_data.js" defer></script>
+	<script src="besprekings_data.js" defer></script>
+	<script src="verblyf_main.js" defer></script>
 </head>
 
 <body>
@@ -90,56 +94,21 @@
 						<th>Beskrywing</th>
 					</tr>
 				</thead>
-				<tbody>
-					<tr>
-						<th>Bosveld Chalet</th>
-						<td>4 persone</td>
-						<td>R1,800 – R2,500</td>
-						<td>Plaaswandeling, Kampvuur-ete</td>
-						<td>Knus chalet met privaat badkamer, kombuis en uitsig oor die veld. Ideaal vir gesinne of klein groepe.</td>
-					</tr>
-					<tr>
-						<th>Wildkamp Lodge</th>
-						<td>6 persone</td>
-						<td>R2,800 – R3,500</td>
-						<td>Jagtoer, Leeus kyk, Plaas explore</td>
-						<td>Ruim lodge met oop leefarea, buitebraai en toegang tot die kampvuurkring. Perfek vir avontuurlustige groepe.</td>
-					</tr>
-					<tr>
-						<th>Safari Tentkamp</th>
-						<td>2 persone</td>
-						<td>R1,200 – R1,800</td>
-						<td>Veldrit, Sononderdrankie</td>
-						<td>Luukse tent met houtdek en uitsig oor die rivier. Romantiese opsie vir paartjies.</td>
-					</tr>
-					<tr>
-						<th>Rivierhuis</th>
-						<td>8 persone</td>
-						<td>R3,500 – R4,500</td>
-						<td>Bootvaart, Visvang, Plaas explore</td>
-						<td>Groot huis langs die rivier met kombuis, eetarea en veranda. Ideaal vir groot groepe of families.</td>
-					</tr>
-					<tr>
-						<th>Jagterskamp</th>
-						<td>10 persone</td>
-						<td>R4,000 – R5,000</td>
-						<td>Jagtoer, Vleisbraai, Kampvuurstories</td>
-						<td>Tradisionele jagkamp met slaapsale, eetarea en vuurkring. Gesellig en vol karakter.</td>
-					</tr>
-					<tr>
-						<th>Leeuspoor Luukse Chalet</th>
-						<td>2 persone</td>
-						<td>R2,800 – R3,800</td>
-						<td>Leeus kyk, Spa behandeling, Sononderdrankie</td>
-						<td>Eksklusiewe chalet vir paartjies wat luuksheid en stilte soek.</td>
-					</tr>
+				<tbody id="verblyfRye">
+					<!--Rye word in js gestel-->
 				</tbody>
 				<tfoot></tfoot>
 			</table>
 		</div>
 
 		<br> <!--Wit Spasie-->
-		
+
+		<!--JS Kalender-->
+		<div id="calendar" class="tableContainer"></div>
+		<div id="calendar_buttons" class="cal_buttons"></div>
+
+		<br>
+
 		<!--Verblyf Form-->
 		<form id="verblyfForm" action="http://www.example.com/leeuspoor/verblyfvorm" method="post">
 			<div class="formHead">
@@ -162,7 +131,7 @@
 					</div>
 					<div class="formRow">
 						<label for="foon">Foon Nommer</label>
-						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" />
+						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="\d{10}|(\(\d{3}\)\s*)?\d{3}[\s\-]?\d{4}" />
 					</div>
 				</div>
 				<div class="formRow">
@@ -184,19 +153,14 @@
 				</div>
 				<div class="formRow">
 					<label for="verblyfsoorte">Verblyf Tipe*</label>
-					<select name="tipeVerblyfsoorte" id="verblyfsoorte" size="1" required>
-						<option value="bosveld_chalet">Bosveld Chalet</option>
-						<option value="wildkamp_lodge">Wildkamp Lodge</option>
-						<option value="safari_tentkamp">Safari Tentkamp</option>
-						<option value="rivierhuis">Rivierhuis</option>
-						<option value="jagterskamp">Jagterskamp</option>
-						<option value="leeuspoor_luukse_chalet">Leeuspoor Luukse Chalet</option>
+					<select name="tipeVerblyfsoorte" id="verblyfsoorte" size="1" onchange="stelKorrekteGasteMax(this.value)" required> <!--Stel gaste max wanneer opsie keuse verander-->
+						<!--Opsies word in js gevul-->
 					</select>
 				</div>
 				<div class="formColumn">
 					<div class="formRow">
 						<label for="begin">Begin Datum*</label>
-						<input name="beginDatum" id="begin" type="date" required />
+						<input name="beginDatum" id="begin" type="date" required onchange="stelDatumEindMin(this, 'eind')" /> <!--Stel eind datum min wanneer begin datum verander-->
 					</div>
 					<div class="formRow">
 						<label for="eind">Eind Datum*</label>

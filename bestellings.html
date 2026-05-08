@@ -16,6 +16,8 @@
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="bestellings_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
+	<script src="table_data.js" defer></script> <!--defer laat die script na die html geload is load-->
+	<script src="bestellings_main.js" defer></script>
 </head>
 
 <body>
@@ -82,23 +84,24 @@
 				<legend>Item Besonderhede</legend>
 				<div class="formRow">
 					<label for="produknaam">Produk Naam</label>
-					<input naam="produkNaam" id="produknaam" type="text"/>
+					<input naam="produkNaam" id="produknaam" type="text" oninput="turnOnInput('naam')"/> <!--Disable ander inputs wanneer getik word-->
 				</div>
 				<div class="formRow">
-					<label for="produkprys">Produk Prys</label>
-					<input naam="produkPrys" id="produkprys" class="spinner" type="number" step="100" min="100" max="4500"/>
+					<label for="produkprys">Produk Prys Minimum</label>
+					<input naam="produkPrys" id="produkprys" class="spinner" type="number" step="100" min="100" max="4500" oninput="turnOnInput('prys')"/> <!--Disable ander inputs wanneer getik word-->
 				</div>
 				<div class="formRow">
-					<label for="produkhoeveelheid">Produk Hoeveelheid Oor</label>
-					<input name="produkHoeveelheid" id="produkhoeveelheid" class="spinner" type="number" step="1" min="0"/>
+					<label for="produkhoeveelheid">Produk Hoeveelheid Oor Minimum</label>
+					<input name="produkHoeveelheid" id="produkhoeveelheid" class="spinner" type="number" step="1" min="0" oninput="turnOnInput('hoeveelheid')"/> <!--Disable ander inputs wanneer getik word-->
 				</div>
 			</fieldset>
 
 			<div class="vormKnoppies">
 				<input class="button" type="submit" value="Soek" />
-				<input class="button" type="reset" value="Kanselleer" />
+				<input class="button" type="reset" value="Kanselleer" onclick="kanselleerSoektog()" /> <!--Vat resultate weg-->
 			</div>
 		</form>
+		<div id="resultate" class="tableContainer"></div> <!--Resultate afdeling vir js-->
 
 		<br> <!--Wit Spasie-->
 
@@ -113,108 +116,13 @@
 				<thead> <!--Tabel Headings-->
 					<tr>
 						<th rowspan="2">Produk</th>
-						<th rowspan="2">Prysrange (ZAR)</th>
+						<th rowspan="2">Prys (ZAR)</th>
 						<th rowspan="2">Gebruik / Besonderhede</th>
 						<th rowspan="2">Hoeveelheid Oor</th>
 					</tr>
 				</thead>
-				<tbody>
-					<tr><!--Sub Kategorie wat oor alle kollome strek-->
-						<th colspan="4" class="subCategory">PlaasProdukte</th>
-					</tr>
-					<tr>
-						<th>Biltong Pakket (1kg)</th>
-						<td>R350 – R500</td>
-						<td>Vars wildsvleis; ideaal vir geskenke of persoonlike gebruik.</td>
-						<td>40</td>
-					</tr>
-					<tr>
-						<th>Droëwors Pakket (1kg)</th>
-						<td>R300 – R450</td>
-						<td>Tradisionele plaasproduk; gewild vir kampeer en veldtoere.</td>
-						<td>35</td>
-					</tr>
-					<tr>
-						<th>Geskenkpakkette</th>
-						<td>R1,000 – R2,500</td>
-						<td>Kombinasie van biltong, droëwors en leeritem; perfek vir spesiale geleenthede.</td>
-						<td>10</td>
-					</tr>
-					<tr>
-						<th>Plaas Dekor Item (Houtwerk)</th>
-						<td>R600 – R1,200</td>
-						<td>Handgemaakte houtbeeldjies of dekor; bring die veldhuis-atmosfeer tuis.</td>
-						<td>20</td>
-					</tr>
-					<tr>
-						<th colspan="4" class="subCategory">Messe</th>
-					</tr>
-					<tr>
-						<th>Jagmes (Handgemaak)</th>
-						<td>R1,200 – R2,000</td>
-						<td>Hoë kwaliteit staal; ideaal vir veldwerk en vleissny.</td>
-						<td>25</td>
-					</tr>
-					<tr>
-						<th>Gegraveerde Jagmes</th>
-						<td>R1,500 – R2,500</td>
-						<td>Gepersonaliseerde mes met naam of datum; perfekte geskenk.</td>
-						<td>12</td>
-					</tr>
-					<tr>
-						<th colspan="4" class="subCategory">Krokodil Produkte</th>
-					</tr>
-					<tr>
-						<th>Krokodilvel Beursie</th>
-						<td>R2,500 – R3,500</td>
-						<td>Eksklusiewe leerproduk; stylvol en duursaam.</td>
-						<td>8</td>
-					</tr>
-					<tr>
-						<th>Krokodilvel Belt</th>
-						<td>R1,800 – R2,800</td>
-						<td>Handgemaakte belt; unieke tekstuur en luukse afwerking.</td>
-						<td>15</td>
-					</tr>
-					<tr>
-						<th colspan="4" class="subCategory">Volstruis Produkte</th>
-					</tr>
-					<tr>
-						<th>Volstruisleer Handsak</th>
-						<td>R3,000 – R4,500</td>
-						<td>Luukse handsak van volstruisleer; uniek en stylvol.</td>
-						<td>6</td>
-					</tr>
-					<tr>
-						<th>Volstruisvere Dekor</th>
-						<td>R400 – R700</td>
-						<td>Versierings of geskenke; lig en elegant.</td>
-						<td>30</td>
-					</tr>
-					<tr>
-						<th colspan="4" class="subCategory">Slang Produkte</th>
-					</tr>
-					<tr>
-						<th>Slangevel Belt</th>
-						<td>R2,200 – R3,200</td>
-						<td>Eksotiese leeritem; sterk en opvallend.</td>
-						<td>9</td>
-					</tr>
-					<tr>
-						<th>Slangevel Sleutelhanger</th>
-						<td>R250 – R400</td>
-						<td>Klein geskenkitem; eksklusief en uniek.</td>
-						<td>50</td>
-					</tr>
-					<tr>
-						<th colspan="4" class="subCategory">Leeu Produkte</th>
-					</tr>
-					<tr>
-						<th>Leeumotief Houtbeeldjie</th>
-						<td>R800 – R1,500</td>
-						<td>Dekorbeeldjie van ’n leeu; simboliseer krag en veldkarakter.</td>
-						<td>18</td>
-					</tr>
+				<tbody id="produkRye">
+					<!--Rye word met js gevul-->
 				</tbody>
 				<tfoot></tfoot>
 			</table>
@@ -244,7 +152,7 @@
 					</div>
 					<div class="formRow">
 						<label for="foon">Foon Nommer</label>
-						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" />
+						<input naam="custFoon" id="foon" type="tel" placeholder="(nnn) nnn-nnnn" pattern="\d{10}|(\(\d{3}\)\s*)?\d{3}[\s\-]?\d{4}" />
 					</div>
 				</div>
 				<div class="formRow">
@@ -262,25 +170,13 @@
 				<legend>Produk Besonderhede</legend>
 				<div class="formRow">
 					<label for="produksoorte">Produk Keuse</label> <!--Kan net een produk per bestelling maak-->
-					<select name="tipeProduksoorte" id="produksoorte" size="1"> <!--Moet lateraan net produkte wys wat meer as 0 items oor het-->
-						<option value="biltong">🦌Biltong Pakket (1kg)</option>
-						<option value="droewors">🦌Droëwors Pakket (1kg)</option>
-						<option value="geskenk">🦌Geskenkpakket</option>
-						<option value="dekor_item">🦌Plaas Dekor Item (Houtwerk)</option>
-						<option value="jagmes">🔪Jagmes (Handgemaak)</option>
-						<option value="gegraveerde_jagmes">🔪Gegraveerde Jagmes</option>
-						<option value="krokodil_beursie">🐊Krokodilvel Beursie</option>
-						<option value="krokodil_belt">🐊Krokodilvel Belt</option>
-						<option value="volstruisleer_handsak">🪶Volstruisleer Handsak</option>
-						<option value="volstruisvere_dekor">🪶Volstruisvere Dekor</option>
-						<option value="slangevel_belt">🐍Slangevel Belt</option>
-						<option value="slangevel_sleutelhanger">🐍Slangevel Sleutelhanger</option>
-						<option value="leeumotief_houtbeeldtjie">🦁Leeumotief Houtbeeldjie</option>
+					<select name="tipeProduksoorte" id="produksoorte" size="1" onchange="stelKorrekteHoeveelheid(this.value)"> <!--Stel hoeveelheid max wanneer produk keuse verander-->
+						<!--Opsies word met js gevul-->
 					</select>
 				</div>
 				<div class="formRow">
 					<label for="items">Aantal Items*</label>
-					<input name="aantalItems" id="items" class="spinner" type="number" value="1" step="1" min="1" max="20" required/> <!--Wil hierdie max laat verander soos wat die produk keuse verander-->
+					<input name="aantalItems" id="items" class="spinner" type="number" value="1" step="1" min="1" max="20" required/>
 				</div>
 			</fieldset>
 

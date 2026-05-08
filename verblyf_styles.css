@@ -1,3 +1,37 @@
 @charset "utf-8";
 
-/* Geen spesiale styles vir nou nie */
+table {
+	width: 100%; /* Stel wydte an 100% */
+}
+
+.cal_buttons {
+	width: 80%; /* Stel wydte an 80% */
+	display: flex; /* Stel display na flex */
+	justify-content: space-between; /* Laat items aan die twee teenoorgestelde kante wees */
+}
+
+.calendar_none {
+	border: none; /* Vat border weg */
+}
+
+.calendar_weekdays {
+	width: 14.28%; /* Stel wydte van 14.28% */
+	font-size: 1em; /* Stel font grootte na 1em */
+}
+
+.calendar_dates {
+	text-align: left; /* Stel text na linkerkant */
+	vertical-align: top; /* Laat teks bo wys */
+	font-size: 0.8em; /* Stel font grootte na 0.8em */
+	padding: 3px; /* Stel padding na 3px */
+	height: 60px; /* Stel hoogte na 60px */
+}
+
+.calendar_today {
+	font-weight: bold; /* Stel font gewig na bold */
+	background-color: hsl(40, 61%, 74%); /* Stel agtergrond kleur */
+}
+
+.calendar_today div {
+	font-weight: bold; /* Stel font gewig na bold */
+}

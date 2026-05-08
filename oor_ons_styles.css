@@ -24,6 +24,22 @@
 	padding: 50px 0px; /* Gee 'n padding van 50px bo en onder */
 }
 
+.video {
+	width: 100%; /* Stel wydte na 100% */
+}
+
+.video video {
+	width: 40%; /* Stel wydte na 40% */
+	margin: 30px auto; /* Gee margin bo en onder 30px en regs en links auto */
+}
+
+@media only screen and (max-width: 1000px) {
+	.video video {
+		width: 90%; /* Stel wydte na 90% */
+		margin: 20px auto; /* Gee margin bo en onder 20px en regs en links auto */
+	}
+}
+
 .OorOnsSeksieRegs {
 	flex-flow: row wrap-reverse; /* Laat items langs mekaar wys en laat die items na 'n nuwe lyn wrap in reverse */
 }
