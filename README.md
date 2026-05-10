@@ -19,5 +19,8 @@ Fase 2 Commits
 - [ ] [Gaan na fase 2.3 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/da2b63aecf0550fc0d0fb6414e9d6b341a04d753)
 
 Fase 3 Commits
-- [ ] [Gaan an fase 3.1 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/25e17e057a0fb3748f3f8bbafa41696fdddd845a)
-- [ ] [Gaan an fase 3.2 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/890523e6cdb399049b3bb381efb40e7b78237c33)
+- [ ] [Gaan na fase 3.1 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/25e17e057a0fb3748f3f8bbafa41696fdddd845a)
+- [ ] [Gaan na fase 3.2 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/890523e6cdb399049b3bb381efb40e7b78237c33)
+
+Fase 4 Commits
+- [ ] [Gaan na fase 4 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/8c66e3acb9d2c0301934664eda092ace6679c2ba)
