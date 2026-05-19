@@ -16,9 +16,9 @@
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="verblyf_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
-	<script src="base_functions.js" defer></script>
 	<script src="table_data.js" defer></script>
-	<script src="besprekings_data.js" defer></script>
+	<script src="base_functions.js" defer></script>
+	<script src="cal_base_functions.js" defer></script>
 	<script src="verblyf_main.js" defer></script>
 </head>
 
@@ -77,29 +77,7 @@
 	<!--Pryslys-->
 	<h1>Bespreek</h1>
 	<section class="Pryslys">
-		<div class="tableContainer">
-			<!--Verblyf Opsies Tabel-->
-			<table>
-				<caption>Verblyfopsies en Pakkette</caption>
-				<colgroup>
-					<col id="eersteKol" />
-					<col id="anderKols" span="4" />
-				</colgroup>
-				<thead>
-					<tr>
-						<th>Verblyf Tipe</th>
-						<th>Kapasiteit</th>
-						<th>Prys per Nag (ZAR)</th>
-						<th>Aktiwiteite Ingesluit</th>
-						<th>Beskrywing</th>
-					</tr>
-				</thead>
-				<tbody id="verblyfRye">
-					<!--Rye word in js gestel-->
-				</tbody>
-				<tfoot></tfoot>
-			</table>
-		</div>
+		<div id="verblyfTabel" class="tableContainer"></div>
 
 		<br> <!--Wit Spasie-->
 

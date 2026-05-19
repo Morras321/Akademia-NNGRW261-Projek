@@ -120,10 +120,11 @@ function lastDayInMonth(year, month) {
 
 /* Function to write table rows for each day of the month */
 function calDays(calDate) {
+	var year = calDate.getFullYear();
 	var month = calDate.getMonth();
 
 	// Determine the starting day of the month
-	var day = new Date(calDate.getFullYear(), month, 1);
+	var day = new Date(year, month, 1);
 	var weekDay = day.getDay();
 
 	// Write blank cells preceding the starting day
@@ -139,13 +140,14 @@ function calDays(calDate) {
 		day.setDate(i);
 		weekDay = day.getDay();
 		var data = "";
-		if (verblyf_besprekings[month][i - 1].length > 0) {
-			for (var j = 0; j < verblyf_besprekings[month][i - 1].length; j++) {
-				data += "<br /><div>" + verblyf_tipe[verblyf_besprekings[month][i - 1][j]] + " Bespreking</div>"
+		var index = besprekings_verblyf.findIndex(ry => ry[0] === day.toISOString());
+		if (index !== -1 && besprekings_verblyf[index][1].length > 0) {
+			for (var j = 0; j < besprekings_verblyf[index][1].length; j++) {
+				data += "<br /><div>" + verblyf_tipe[besprekings_verblyf[index][1][j]] + " Bespreking</div>";
 			}
 		}
 		if (weekDay === 0) htmlCode += "<tr>";
-		if (i === highlightDay.getDate() && month === highlightDay.getMonth()) {
+		if (i === highlightDay.getDate() && month === highlightDay.getMonth() && year === highlightDay.getFullYear()) {
 			htmlCode += "<td class='calendar_dates calendar_today'>" + i + data + "</td>";
 		} else {
 			htmlCode += "<td class='calendar_dates'>" + i + data + "</td>";
@@ -160,41 +162,36 @@ function calDays(calDate) {
 // As bespreking gemaak is opdateer kalender. Kan oor verskeie maande bespreek
 function stelBespreking(beginDatum, eindDatum) {
 	var verblyf_tipe_indeks = parseInt(document.getElementById("verblyfsoorte").value, 10);
-	for (var i = beginDatum.getMonth(); i <= eindDatum.getMonth(); i++) { // Gaan deur maande wat bespreek is
-		var begin = beginDatum.getDate();
-		var einde = eindDatum.getDate();
-		if (eindDatum.getMonth() > i) {
-			einde = lastDayInMonth(2026, i); // Gaan altyd 2026 wees, vir demonstrasie doeleindes
+
+	var currentDatum = new Date(beginDatum);
+	while (currentDatum <= eindDatum) {
+		var index = besprekings_verblyf.findIndex(ry => ry[0] === currentDatum.toISOString());
+		if (index === -1) {
+			besprekings_verblyf.push([
+				currentDatum.toISOString(),
+				[verblyf_tipe_indeks]
+			]);
+		} else {
+			besprekings_verblyf[index][1].push(verblyf_tipe_indeks);
 		}
-		if (beginDatum.getMonth() < i) {
-			begin = 1;
-		}
-		for (var j = begin; j <= einde; j++) {
-			verblyf_besprekings[i][j - 1].push(verblyf_tipe_indeks);
-		}
+
+		currentDatum.setDate(currentDatum.getDate() + 1);
 	}
 
+	opdateerLocalStorageDB();
 	createCalendar(thisDay);
 }
 
 // Kyk of bespreeking op een van die voorgestelde dae klaar gemaak is
 function isDaeBespreek(beginDatum, eindDatum) {
 	var verblyf_tipe_indeks = parseInt(document.getElementById("verblyfsoorte").value, 10);
-	for (var i = beginDatum.getMonth(); i <= eindDatum.getMonth(); i++) { // Gaan deur maande wat bespreek is
-		console.log("i:" + i);
-		var begin = beginDatum.getDate();
-		var einde = eindDatum.getDate();
-		if (eindDatum.getMonth() > i) {
-			einde = lastDayInMonth(2026, i); // Gaan altyd 2026 wees, vir demonstrasie doeleindes
-		}
-		if (beginDatum.getMonth() < i) {
-			begin = 1;
-		}
-		for (var j = begin; j <= einde; j++) {
-			console.log("j:" + j);
-			if (verblyf_besprekings[i][j - 1].includes(verblyf_tipe_indeks)) {
-				return true
-			}
+
+	beginDatum.setHours(0, 0, 0, 0);
+	eindDatum.setHours(0, 0, 0, 0);
+	for (var i = 0; i < besprekings_verblyf.length; i++) {
+		var tempDatum = new Date(besprekings_verblyf[i][0]);
+		if ((tempDatum >= beginDatum && tempDatum <= eindDatum) && (besprekings_verblyf[i][1].includes(verblyf_tipe_indeks))) {
+			return true;
 		}
 	}
 
@@ -231,6 +228,6 @@ var thisDay = new Date();
 
 createCalendar(thisDay);
 checkFormSubmit()
-verblyfTableRows();
+document.getElementById("verblyfTabel").innerHTML = maakTabel("verblyf", false, ["Verblyf Tipe", "Kapasiteit", "Prys per Nag (ZAR)", "Aktiwiteite Ingesluit", "Beskrywing"], ["", "", "Vanaf R"]);
 populateVerblyfSoorte();
 stelKorrekteGasteMax(0);
