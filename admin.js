@@ -19,6 +19,7 @@ function refreshTabelle() {
 	document.getElementById("produk").innerHTML = maakTabel("produk", true);
 	document.getElementById("kategorie").innerHTML = maakTabel("kategorie", true, ["Kategorie Naam", "Hoeveelheid Produkte", "Kategorie Emoji"]);
 	document.getElementById("besprekings_verblyf").innerHTML = maakBesprekingsEditTabel("verblyf", "verblyf_tipe", ["Datum", "Verblyf Tipes"]);
+	document.getElementById("besprekings_jag").innerHTML = maakBesprekingsEditTabel("jag", null, ["Datum", "Bespreek"]);
 	document.getElementById("gebruikers").innerHTML = maakTabel("gebruikers", true, ["Gebruikers Naam", "Wagwoord"]);
 	stelKorrekteMinimum();
 }
@@ -34,6 +35,7 @@ function steekFormsWeg() {
 	document.getElementById("produk").parentElement.classList.add("geen-display");
 	document.getElementById("kategorie").parentElement.classList.add("geen-display");
 	document.getElementById("besprekings_verblyf").parentElement.classList.add("geen-display");
+	document.getElementById("besprekings_jag").parentElement.classList.add("geen-display");
 	document.getElementById("gebruikers").parentElement.classList.add("geen-display");
 	document.getElementById("resetForm").parentElement.classList.add("geen-display");
 }
@@ -62,6 +64,7 @@ function checkFormSubmit() {
 		"produk",
 		"kategorie",
 		"besprekings_verblyf",
+		"besprekings_jag",
 		"gebruikers"
 	];
 

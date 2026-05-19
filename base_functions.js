@@ -243,7 +243,11 @@ function maakBesprekingsEditTabel(tabel_naam, tipe_skikking_naam, custom_cols = 
 			if (Array.isArray(skikkingDB["besprekings_" + tabel_naam][row][col])) {
 				var temp = [];
 				for (var k = 0; k < skikkingDB["besprekings_" + tabel_naam][row][col].length; k++) {
-					temp.push(skikkingDB[tipe_skikking_naam][skikkingDB["besprekings_" + tabel_naam][row][col][k]]);
+					if (tipe_skikking_naam === null) {
+						temp.push("Bespreking");
+					} else {
+						temp.push(skikkingDB[tipe_skikking_naam][skikkingDB["besprekings_" + tabel_naam][row][col][k]]);
+					}
 				}
 				tabelHTML += temp.join(",");
 			} else {

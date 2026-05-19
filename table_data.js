@@ -52,6 +52,7 @@ var produk_hoeveelheid = [];
 var kategorie_produk = [];
 var gebruikers_admin = [];
 var besprekings_verblyf = [];
+var besprekings_jag = [];
 // =========================
 
 // Stel objek op met skikkings.
@@ -75,7 +76,8 @@ var skikkingDB = {
 	produk_hoeveelheid: produk_hoeveelheid,
 	kategorie_produk: kategorie_produk,
 	gebruikers_admin: gebruikers_admin,
-	besprekings_verblyf: besprekings_verblyf
+	besprekings_verblyf: besprekings_verblyf,
+	besprekings_jag: besprekings_jag
 };
 
 // Hierdie objek wys die presiese datatipes van elke skikking, sodat ons later die met die regte datatipe kan stoor en die regte input tipes gebruik
@@ -96,7 +98,8 @@ var skikkingDatatipes = {
 	produk_hoeveelheid: 0,
 	kategorie_produk: ["", 0, ""],
 	gebruikers_admin: ["", ""],
-	besprekings_verblyf: ["", [0]]
+	besprekings_verblyf: ["", [0]],
+	besprekings_jag: ["", [0]]
 };
 
 /* Funksies */
@@ -394,6 +397,43 @@ function resetLocalStorageDBNaDefaults() {
 		[new Date(2026, 4, 17).toISOString(), [1, 5]]
 	];
 
+	var besprekings_jag = [
+		[new Date(2025, 0, 10).toISOString(), [0]],
+		[new Date(2025, 0, 11).toISOString(), [0]],
+		[new Date(2025, 0, 12).toISOString(), [0]],
+
+		[new Date(2025, 2, 14).toISOString(), [0]],
+		[new Date(2025, 2, 15).toISOString(), [0]],
+		[new Date(2025, 2, 16).toISOString(), [0]],
+
+		[new Date(2025, 6, 25).toISOString(), [0]],
+		[new Date(2025, 6, 26).toISOString(), [0]],
+		[new Date(2025, 6, 27).toISOString(), [0]],
+
+		[new Date(2025, 9, 3).toISOString(), [0]], 
+		[new Date(2025, 9, 4).toISOString(), [0]], 
+		[new Date(2025, 9, 5).toISOString(), [0]], 
+
+		[new Date(2025, 11, 19).toISOString(), [0]], 
+		[new Date(2025, 11, 20).toISOString(), [0]], 
+		[new Date(2025, 11, 21).toISOString(), [0]], 
+
+		[new Date(2026, 1, 13).toISOString(), [0]],
+		[new Date(2026, 1, 14).toISOString(), [0]],
+		[new Date(2026, 1, 15).toISOString(), [0]],
+
+		[new Date(2026, 3, 17).toISOString(), [0]],
+		[new Date(2026, 3, 18).toISOString(), [0]],
+		[new Date(2026, 3, 19).toISOString(), [0]],
+
+		[new Date(2026, 4, 9).toISOString(), [0]],
+		[new Date(2026, 4, 10).toISOString(), [0]],
+		[new Date(2026, 4, 11).toISOString(), [0]],
+		[new Date(2026, 4, 15).toISOString(), [0]],
+		[new Date(2026, 4, 16).toISOString(), [0]],
+		[new Date(2026, 4, 17).toISOString(), [0]]
+	];
+
 	var gebruikers_admin = [
 		["admin", "admin"],
 		["Piet", "1234"]
@@ -417,7 +457,8 @@ function resetLocalStorageDBNaDefaults() {
 		produk_hoeveelheid: produk_hoeveelheid,
 		kategorie_produk: kategorie_produk,
 		gebruikers_admin: gebruikers_admin,
-		besprekings_verblyf: besprekings_verblyf
+		besprekings_verblyf: besprekings_verblyf,
+		besprekings_jag: besprekings_jag
 	};
 
 	opdateerLocalStorageDB(skikkingDB);
