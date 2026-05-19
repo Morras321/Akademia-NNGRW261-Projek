@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+	Portefeuljeprojek
+
+	Author: Morne Ras
+
+	Filename: teken_in.html
+-->
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!--Stel die viewport se wydte na die toestel se wydte met 'n aanvanklike grote van 1-->
+	<title>Leeuspoor Teken In</title>
+	<!--Css Styles vir verskillende media tipes-->
+	<link rel="stylesheet" href="reset.css" media="all">
+	<link rel="stylesheet" href="base_styles.css" media="screen">
+	<!--<link rel="stylesheet" href="index_styles.css" media="screen">-->
+	<link rel="stylesheet" href="print_styles.css" media="print">
+	<script src="table_data.js" defer></script>
+	<script src="base_functions.js" defer></script>
+	<script src="teken_in.js" defer></script>
+</head>
+
+<body>
+	<header>
+		<!--Logo - Image gemaak deur Copilot AI-->
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
+		<!--Navigasie-->
+		<nav>
+			<!--Hamburger Dropsdown vir mobiele toestelle-->
+			<a id="navicon" href="#">
+				<img src="Icons/navicon.png" alt="navicon">
+			</a>
+			<ul id="Navigasie">
+				<li><a href="index.html">Tuis</a></li>
+				<li><a href="oor_ons.html">Oor Ons</a></li>
+				<li>
+					<a href="besprekings.html">Besprekings</a>
+					<!--Submenu-->
+					<ul>
+						<li><br><a href="jag.html">Jag</a></li>
+						<li><br><a href="verblyf.html">Verblyf</a><br></li>
+					</ul>
+				</li>
+				<li><a href="bestellings.html">Bestellings</a></li>
+				<li><a href="kontak.html">Kontak</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<!--Hero-Seksie-->
+	<section class="Hero">
+		<!--Wydverspreide (Hero) beeld-->
+		<img src="https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tuis Welkom Image">
+		<h2>
+			Jagspoor Gebruiker Toegang
+		</h2>
+		<a href="#teken_in_vorm" class="button">Teken In</a>
+	</section>
+
+	<section class="Pryslys">
+		<form id="teken_in_vorm" action="http://www.example.com/leeuspoor/teken_invorm" method="post">
+			<div class="formHead">
+				<h2>Teken In</h2>
+				<p>
+					Vul die vorm hieronder in om by leeuspoor in te teken.
+				</p>
+				<p>Vereiste waardes word met 'n asterisk gemerk (*)</p>
+			</div>
+			<fieldset>
+				<legend>Kontak Inligting</legend>
+				<div class="formRow">
+					<label for="gebruikernaam">Gebruiker Naam*</label>
+					<input naam="custGebruikerNaam" id="gebruikernaam" type="text" required />
+				</div>
+				<div class="formRow">
+					<label for="wagwoord">Wagword*</label>
+					<input name="custWagwoord" id="wagwoord" type="password" required />
+				</div>
+			</fieldset>
+
+			<div class="vormKnoppies">
+				<input class="button" type="submit" value="Teken In" />
+				<input class="button" type="reset" value="Kanselleer" />
+			</div>
+		</form>
+	</section>
+
+	<footer>
+		<!--Logo-->
+		<a href="index.html"><img src="Prente/Leeuspoor Logo 3 met agtergrond.png" alt="Logo"></a>
+		<hr>
+		<!--Kontak Besonderhede-->
+		<div class="FooterKontak">
+			<div class="General">
+				<!--Alle ikone is vanaf https://fontawesome.com -->
+				<div>
+					<img src="Icons/location-crosshairs-solid-full.svg" alt="Location">
+					<a href="https://maps.app.goo.gl/JDEn7URRkLdKgZmP6">Mopani District Municipality</a>
+				</div>
+				<div>
+					<img src="Icons/phone-solid-full.svg" alt="Phone">
+					<a href="tel:+27-87-555-2188">+27 (87) 555-2188</a>
+				</div>
+				<div>
+					<img src="Icons/envelope-solid-full.svg" alt="">
+					<a href="mailto:ontvangs@leeuspoor.com">ontvangs@leeuspoor.com</a>
+				</div>
+			</div>
+			<hr>
+			<!--Sosiale Media-->
+			<div class="Sosiaal">
+				<!--Gaan lees oor hoe om elke logo te gebruik-->
+				<div><a href=""><img src="Icons/Facebook_Logo_Primary.png" alt="Facebook"></a></div>
+				<div><a href=""><img src="Icons/Instagram_Glyph_Gradient.png" alt="Instagram"></a></div>
+				<div><a href=""><img src="Icons/yt_icon_red_digital.png" alt="Youtube"></a></div>
+				<div><a href=""><img src="Icons/logo-black.png" alt="X"></a></div>
+			</div>
+		</div>
+		<hr>
+
+		<!--Credits Section-->
+		<div class="FooterCredits">
+			<a href="https://www.flaticon.com/free-icons/lion" title="lion icons">Lion icons created by surang - Flaticon</a>
+			<a href="https://www.fontawesome.com">Ander icons from FontAwesome</a>
+			<a href="https://images.unsplash.com">Wydverspryde Images vanaf Unsplash</a>
+			<a href="https://copilot.microsoft.com/">Logo gegenereer deur Copilot AI</a>
+		</div>
+	</footer>
+</body>
+</html>

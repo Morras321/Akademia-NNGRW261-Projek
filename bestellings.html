@@ -17,6 +17,7 @@
 	<link rel="stylesheet" href="bestellings_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
 	<script src="table_data.js" defer></script> <!--defer laat die script na die html geload is load-->
+	<script src="base_functions.js" defer></script>
 	<script src="bestellings_main.js" defer></script>
 </head>
 
@@ -30,11 +31,11 @@
 			<a id="navicon" href="#">
 				<img src="Icons/navicon.png" alt="navicon">
 			</a>
-			<ul>
+			<ul id="Navigasie">
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a id="dropdown" href="besprekings.html">Besprekings</a>
+					<a href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><br><a href="jag.html">Jag</a></li>
@@ -106,27 +107,7 @@
 		<br> <!--Wit Spasie-->
 
 		<!--Produkte Tabel-->
-		<div class="tableContainer">
-			<table>
-				<caption>Produkte</caption>
-				<colgroup> <!--4 Kollome-->
-					<col id="eersteKol" />
-					<col id="anderKols" span="3" />
-				</colgroup>
-				<thead> <!--Tabel Headings-->
-					<tr>
-						<th rowspan="2">Produk</th>
-						<th rowspan="2">Prys (ZAR)</th>
-						<th rowspan="2">Gebruik / Besonderhede</th>
-						<th rowspan="2">Hoeveelheid Oor</th>
-					</tr>
-				</thead>
-				<tbody id="produkRye">
-					<!--Rye word met js gevul-->
-				</tbody>
-				<tfoot></tfoot>
-			</table>
-		</div>
+		<div id="produkTabel" class="tableContainer"></div>
 
 		<br> <!--Wit Spasie-->
 		

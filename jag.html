@@ -16,8 +16,9 @@
 	<link rel="stylesheet" href="base_styles.css" media="screen">
 	<link rel="stylesheet" href="jag_styles.css" media="screen">
 	<link rel="stylesheet" href="print_styles.css" media="print">
-	<script src="base_functions.js" defer></script>
 	<script src="table_data.js" defer></script>
+	<script src="base_functions.js" defer></script>
+	<script src="cal_base_functions.js" defer></script>
 	<script src="jag_main.js" defer></script>
 </head>
 
@@ -31,11 +32,11 @@
 			<a id="navicon" href="#">
 				<img src="Icons/navicon.png" alt="navicon">
 			</a>
-			<ul>
+			<ul id="Navigasie">
 				<li><a href="index.html">Tuis</a></li>
 				<li><a href="oor_ons.html">Oor Ons</a></li>
 				<li>
-					<a id="dropdown" href="besprekings.html">Besprekings</a>
+					<a href="besprekings.html">Besprekings</a>
 					<!--Submenu-->
 					<ul>
 						<li><br><a href="jag.html">Jag</a></li>
@@ -81,29 +82,7 @@
 	<!--Pryslys-->
 	<h1>Bespreek</h1>
 	<section class="Pryslys">
-		<div class="tableContainer">
-			<!--Tipe Bokke Tabel-->
-			<table>
-				<caption>Tipe bokke om te jag</caption>
-				<colgroup>
-					<col id="eersteKol" />
-					<col id="anderKols" span="4" />
-				</colgroup>
-				<thead>
-					<tr>
-						<th>Boksoort</th>
-						<th>Gem. Vleisopbrengs (kg)</th>
-						<th>Prysreeks (ZAR)</th>
-						<th>Besonderhede</th>
-						<th>Seisoen Beskikbaarheid</th>
-					</tr>
-				</thead>
-				<tbody id="jagRye">
-					<!--Rye word met js gevul-->
-				</tbody>
-				<tfoot></tfoot>
-			</table>
-		</div>
+		<div id="jagTabel" class="tableContainer"></div>
 
 		<br> <!--Wit Spasie-->
 		

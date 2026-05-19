@@ -13,5 +13,5 @@ function populateBokSoorte() {
 	document.getElementById("boksoorte").innerHTML = jagHTML;
 }
 
-jagTableRows();
+document.getElementById("jagTabel").innerHTML = maakTabel("jag", false, ["Boksoort", "Gem. Vleisopbrengs (kg)", "Prysreeks (ZAR)", "Besonderhede", "Seisoen Beskikbaarheid"], ["", "", "Vanaf R"]);
 populateBokSoorte();

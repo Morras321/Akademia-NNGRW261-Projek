@@ -63,6 +63,17 @@ body > h1 {
 	padding: 20px 0px; /* Stel die bo en onder padding 20px en links en regs padding 0px */
 	text-align: center; /* Laat die teks in die middel wees */
 }
+
+.error {
+	color: red; /* Stel kleur na rooi */
+	width: fit-content; /* Laat die wydte so groot soos die teks binne in wees */
+	justify-self: center; /* Laat self in die middel vertoon */
+	padding: 10px; /* Gee 'n padding van 10px */
+}
+
+.geen-display {
+	display: none !important; /* Stel display na none */
+}
 /*==============================================*/
 
 /* Knoppie Styles */

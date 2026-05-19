@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+.editForm {
+	background: none; /* Stel agtergrond na geen */
+	box-shadow: none; /* Stel box-shadow na geen */
+	width: 100%; /* Stel wydte na 100% */
+}
+
+.editForm .button {
+	background-color: hsl(34, 58%, 42%); /* Maak agtergrond goud */
+	width: unset; /* Ontkoppel wydte */
+	height: unset; /* Ontkoppel hoogte */
+	font-size: unset; /* Ontkoppel font grootte */
+	padding: 5px; /* Stel padding na 5px */
+}
+
+.editForm .button:hover {
+	background-color: hsl(40, 61%, 74%); /* Maak agtergrond ligte geel */
+}
+
+.editForm .buttonContainer {
+	margin: 20px auto; /* Stel boonste en onderste margin na 20px en links en regs margin na auto */
+}
+
+.editForm .buttonContainer .button {
+	padding: 10px; /* Stel padding na 10px */
+}

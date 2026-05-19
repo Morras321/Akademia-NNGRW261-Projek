@@ -2,7 +2,7 @@
 
 // Verfris Produkte Tabel en Form Data
 function stelBladsyDefaults() {
-	produkTableRows();
+	document.getElementById("produkTabel").innerHTML = maakTabel("produk", false, ["Produk", "Prys (ZAR)", "Gebruik / Besonderhede", "Hoeveelheid Oor"], ["", "Vanaf R"]);
 	populateProdukKeuse();
 	stelKorrekteHoeveelheid(0);
 }
@@ -16,11 +16,11 @@ function populateProdukKeuse() {
 
 	for (var i = 0; i < produk_naam.length; i++) { // Gaan deur elke produk
 		if (i >= kategorie_hoeveelheid) { // Om emoji vir kategorie by te sit
-			kategorie_hoeveelheid += produk_kategorie[kategorie_teller][1];
+			kategorie_hoeveelheid += kategorie_produk[kategorie_teller][1];
 			kategorie_teller++;
 		}
 		produkHTML += '\
-		<option value="' + i + '">' + produk_kategorie[kategorie_teller - 1][2] + produk_naam[i] + '</option>\
+		<option value="' + i + '">' + kategorie_produk[kategorie_teller - 1][2] + produk_naam[i] + '</option>\
 		';
 	}
 
@@ -35,7 +35,8 @@ function stelKorrekteHoeveelheid(produk_nommer) {
 // Trek hoeveelheid af van produk hoeveelheid
 function opdateerProdukHoeveelheid(produk_nommer, hoeveelheid) {
 	produk_hoeveelheid[produk_nommer] -= hoeveelheid;
-	produkTableRows();
+	opdateerLocalStorageDB();
+	document.getElementById("produkTabel").innerHTML = maakTabel("produk", false, ["Produk", "Prys (ZAR)", "Gebruik / Besonderhede", "Hoeveelheid Oor"], ["", "Vanaf R"]);
 }
 
 // Vertoon 'n dankie alert met naam wat ingevoer was
@@ -189,6 +190,7 @@ function turnOnInput(type = "") {
 
 // Hanteer form submits
 function checkFormSubmit() {
+	console.log(document.forms.length);
 	// Wys soek resultate
 	document.forms[0].onsubmit = function() {
 		if (this.checkValidity()) {
