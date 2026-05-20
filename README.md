@@ -1,12 +1,96 @@
 # Leeuspoor Boerdery
 
+## Oorsig
+![Tuisblad](Dokumentasie/Readme%20Fotos/Tuisblad.png)
+Die webtuiste is ontwerp om kliënte toe te laat om:
 
+- Jagtoere en verblyf te bespreek.
+
+- Produkte soos messe en leergoedere te bestel.
+
+- Data op die webtuiste dinamsies te verander deur die gebruik van 'n admin afdeling
+
+## Kenmerke
+- Jag-bespreking vorm met datum-range en spesifieke boksoorte.
+
+- Verblyf-bespreking vorm met keuse van verblyftipe en pakkette.
+
+- Produkte-bestellingsvorm met voorraad-aanwysers.
+
+- Kontakvorm vir navrae en boodskappe.
+
+- Kalenderfunksie wat besprekings en aktiwiteite toon.
+
+- Tabel wysig vorms vir data verandering op webtuiste
+
+## Bladsy Uitleg
+```
+.
+├── Tuis
+├── Oor Ons
+├── Besprekings
+│   ├── Jag
+│   └── Verblyf
+├── Bestellings
+├── Kontak
+└── Teken In / Teken Uit
+    └── Admin
+```
+
+## Tegnologieë
+- HTML5 / CSS / Javascript
+
+- Javascript localStorage vir Data Stoor
+
+## Installasie
+1. Kloneer die repo:
+
+```
+https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab.git
+```
+2. Maak die projek oop in jou IDE of teksredigeerder.
+
+3. Open index.html in jou blaaier.
+
+4. Aanvanklik gaan daar geen data in enige van die tabelle wees nie. So gaan na die **Teken In** blad deur die navigasie bo te gebruik.
+
+5. Teken in met die volgende besonderhede:
+- **Naam:** `admin`
+- **Wagwoord:** `admin`
+
+6. Op die **Admin** blad, blaai af tot die onderkant en druk die **Reset Na Defaults** knoppie, om tabelle met verstek waardes te vul.
+
+## Gebruik
+- Blaai na die Jag-blad om ’n jagtoer te bespreek.
+
+- Gebruik die Verblyf-blad om verblyf te kies en datums te bespreek.
+
+- Bestel produkte via die Produkte-blad.
+
+- Verander tabel data via die Admin-blad
+
+## Toekomstige Uitbreidings
+- Aanlyn betalingsintegrasie (PayFast / PayPal).
+
+- Outomatiese e-posbevestigings vir besprekings.
+
+- Databasis integrasie vir beter en veiliger data stoor.
+
+- Gebruiker sekuriteit en rolle
+
+## Skermskote
+![Tuisblad](Dokumentasie/Readme%20Fotos/Tuisblad.png)
+![Oor Ons](Dokumentasie/Readme%20Fotos/Oor%20Ons.png)
+![Besprekings](Dokumentasie/Readme%20Fotos/Besprekings.png)
+![Bestellings](Dokumentasie/Readme%20Fotos/Bestellings.png)
+![Kontak](Dokumentasie/Readme%20Fotos/Kontak.png)
+![Teken In](Dokumentasie/Readme%20Fotos/Teken%20In.png)
 
 ## Dokumentasie
 
-Dokumentasie van hoe die webblad na elke fase verander is in Word dokumente onder die Dokumentasie vouer gestoor.
+- Dokumentasie van hoe die webblad na elke fase verander is in Word dokumente onder die Dokumentasie vouer gestoor.
 
-# Hoe om fase veranderings in die kode te sien
+## Hoe om fase veranderings van die kode te sien
 
 Onder hierdie projek se commit history [(Klik hier om na die history te gaan)](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commits/main?ref_type=HEADS) kan mens elke commit sien. Die commits is volgens hulle fases vooraan genommer, met 'n klein beskrywing van wat in die commit is.
 
