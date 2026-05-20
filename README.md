@@ -17,6 +17,8 @@ Die webtuiste is ontwerp om kliënte toe te laat om:
 
 - Produkte-bestellingsvorm met voorraad-aanwysers.
 
+- Produkte-Mandjie om bestellings geskiedenis te sien
+
 - Kontakvorm vir navrae en boodskappe.
 
 - Kalenderfunksie wat besprekings en aktiwiteite toon.
@@ -65,7 +67,7 @@ https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gi
 
 - Gebruik die Verblyf-blad om verblyf te kies en datums te bespreek.
 
-- Bestel produkte via die Produkte-blad.
+- Bestel produkte via die Produkte-blad en kyk hoe dit by die mandjie bygevoeg word.
 
 - Verander tabel data via die Admin-blad
 
@@ -115,3 +117,4 @@ Fase 5 Commits
 - [ ] [Gaan an fase 5.3 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/5edaa7bced418e5235fb8078af1e46e8ea81bcbb)
 - [ ] [Gaan an fase 5.4 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/8bda41699db57597d7aa819584176a849c50ebe3)
 - [ ] [Gaan an fase 5.5 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/6c1c1bd5d264bb5476debf935e1083d606d2c766)
+- [ ] [Gaan na fase 5.6 se commit](https://gitlab.akademia.ac.za/rkw/nngrw261/2026/2025050949/portefeulje_projek_gitlab/-/commit/a791bbdb34a7b674d6aba03b23e65bfda2c8e400)
