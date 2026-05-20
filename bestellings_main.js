@@ -188,6 +188,58 @@ function turnOnInput(type = "") {
 	}
 }
 
+// Voeg 'n nuwe bestelling by die sessionStorage mandjie
+function plaasBestellingInMandjie(produk_nommer, hoeveelheid) {
+	var mandjie = JSON.parse(sessionStorage.getItem('mandjie')) || [];
+	mandjie.push([produk_naam[produk_nommer], hoeveelheid]);
+	sessionStorage.setItem('mandjie', JSON.stringify(mandjie));
+}
+
+// Gaan kry mandjie geskiedenis van sessionStorage variable af en maak tabel om inligting te wys
+function maakMandjie() {
+	var tabelHTML = '\
+	<table>\
+		<caption>Mandjie</caption>\
+		<colgroup>\
+			<col id="eersteKol" />\
+			<col id="anderKols" span="1" />\
+		</colgroup>\
+		<thead>\
+			<tr>\
+				<th>Produk</th>\
+				<th>Hoeveelheid</th>\
+			</tr>\
+		</thead>\
+		<tbody>\
+	';
+
+	var mandjie = JSON.parse(sessionStorage.getItem('mandjie')) || [];
+
+	if (mandjie.length > 0) {
+		for (var i = 0; i < mandjie.length; i++) {
+			tabelHTML += '\
+			<tr>\
+				<th>' + mandjie[i][0] + '</th>\
+				<td>' + mandjie[i][1] + '</td>\
+			</tr>\
+			';
+		}
+	} else {
+		tabelHTML += '\
+		<tr>\
+			<th colspan="2" class="error">Geen Produkte in mandjie nie</th>\
+		</tr>\
+		';
+	}
+
+	tabelHTML += '\
+		</tbody>\
+	</table>\
+	';
+
+	document.getElementById("produkMandjie").innerHTML = tabelHTML;
+}
+
 // Hanteer form submits
 function checkFormSubmit() {
 	console.log(document.forms.length);
@@ -211,6 +263,8 @@ function checkFormSubmit() {
 			opdateerProdukHoeveelheid(produk_nommer, hoeveelheid);
 			kanselleerSoektog();
 			stelKorrekteHoeveelheid(produk_nommer);
+			plaasBestellingInMandjie(produk_nommer, hoeveelheid);
+			maakMandjie();
 			vertoonDankieAlert();
 		}
 
@@ -218,5 +272,6 @@ function checkFormSubmit() {
 	};
 };
 
+maakMandjie();
 checkFormSubmit();
 stelBladsyDefaults();
