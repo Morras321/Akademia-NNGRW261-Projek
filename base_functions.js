@@ -122,61 +122,68 @@ function maakTabel(tabel_naam, editable = false, custom_cols = [], custom_row_pr
 		var kategorie_hoeveelheid = null;
 	}
 
-	var kategorie_colspan = keys.length + 1;
-
-	for (var row = 0; row < skikkingDB[keys[0]].length; row++) {
-		// Voeg kategoriee by as daar is
-		if (kategorie_hoeveelheid !== null && row >= kategorie_hoeveelheid) {
-			if (skikkingDB[kategorie[0]][kategorie_teller]) {
-				if (skikkingDB[kategorie[0]][kategorie_teller][1] != 0) {
+	var colspan = (custom_cols.length ? custom_cols.length : keys.length) + (editable ? 1 : 0);
+	if (skikkingDB[keys[0]].length > 0) {
+		for (var row = 0; row < skikkingDB[keys[0]].length; row++) {
+			// Voeg kategoriee by as daar is
+			if (kategorie_hoeveelheid !== null && row >= kategorie_hoeveelheid) {
+				if (skikkingDB[kategorie[0]][kategorie_teller]) {
+					if (skikkingDB[kategorie[0]][kategorie_teller][1] != 0) {
+						tabelHTML += '\
+						<tr>\
+						<th colspan="' + colspan + '" class="subCategory">' + skikkingDB[kategorie[0]][kategorie_teller][2] + skikkingDB[kategorie[0]][kategorie_teller][0] + skikkingDB[kategorie[0]][kategorie_teller][2] + '</th>\
+						</tr>\
+						';
+						kategorie_hoeveelheid += skikkingDB[kategorie[0]][kategorie_teller][1];
+					}
+					kategorie_teller++;
+				} else {
 					tabelHTML += '\
 					<tr>\
-					<th colspan="' + kategorie_colspan + '" class="subCategory">' + skikkingDB[kategorie[0]][kategorie_teller][2] + skikkingDB[kategorie[0]][kategorie_teller][0] + skikkingDB[kategorie[0]][kategorie_teller][2] + '</th>\
+					<th colspan="' + colspan + '" class="subCategory">Ongekategorieseerde Produkte</th>\
 					</tr>\
 					';
-					kategorie_hoeveelheid += skikkingDB[kategorie[0]][kategorie_teller][1];
+					kategorie_hoeveelheid = null;
 				}
-				kategorie_teller++;
-			} else {
-				tabelHTML += '\
-				<tr>\
-				<th colspan="' + kategorie_colspan + '" class="subCategory">Ongekategorieseerde Produkte</th>\
-				</tr>\
-				';
-				kategorie_hoeveelheid = null;
 			}
-		}
-		// Kry data van skikkings en vul die tabel daarmee
-		tabelHTML += '<tr>';
-		for (var col = 0; col < keys.length; col++) {
-			if (Array.isArray(skikkingDB[keys[col]][row])) {
-				for (var k = 0; k < skikkingDB[keys[col]][row].length; k++) {
+			// Kry data van skikkings en vul die tabel daarmee
+			tabelHTML += '<tr>';
+			for (var col = 0; col < keys.length; col++) {
+				if (Array.isArray(skikkingDB[keys[col]][row])) {
+					for (var k = 0; k < skikkingDB[keys[col]][row].length; k++) {
+						tabelHTML += '<td>';
+						if (editable) {
+							var type = kryTabelInputTipe(keys[col], k);
+							tabelHTML += '<input id="' + tabel_naam + '_' + row + '_' + col + '_' + k + '" value="' + skikkingDB[keys[col]][row][k] + '" type="' + type + '">';
+						} else {
+							tabelHTML += (custom_row_prefix[col] ? custom_row_prefix[col] : "") + skikkingDB[keys[col]][row][k];
+						}
+						tabelHTML += '</td>';
+					}
+				} else {
 					tabelHTML += '<td>';
 					if (editable) {
-						var type = kryTabelInputTipe(keys[col], k);
-						tabelHTML += '<input id="' + tabel_naam + '_' + row + '_' + col + '_' + k + '" value="' + skikkingDB[keys[col]][row][k] + '" type="' + type + '">';
+						var type = kryTabelInputTipe(keys[col]);
+						tabelHTML += '<input id="' + tabel_naam + '_' + row + '_' + col + '" value="' + skikkingDB[keys[col]][row] + '" type="' + type + '">';
 					} else {
-						tabelHTML += (custom_row_prefix[col] ? custom_row_prefix[col] : "") + skikkingDB[keys[col]][row][k];
+						tabelHTML += (custom_row_prefix[col] ? custom_row_prefix[col] : "") + skikkingDB[keys[col]][row];
 					}
 					tabelHTML += '</td>';
 				}
-			} else {
-				tabelHTML += '<td>';
-				if (editable) {
-					var type = kryTabelInputTipe(keys[col]);
-					tabelHTML += '<input id="' + tabel_naam + '_' + row + '_' + col + '" value="' + skikkingDB[keys[col]][row] + '" type="' + type + '">';
-				} else {
-					tabelHTML += (custom_row_prefix[col] ? custom_row_prefix[col] : "") + skikkingDB[keys[col]][row];
-				}
-				tabelHTML += '</td>';
 			}
-		}
 
-		if (editable) {
-			tabelHTML += '<td><input class="button" id="' + tabel_naam + '_' + row + '" type="submit" value="Vee Uit"></td>';
-		}
+			if (editable) {
+				tabelHTML += '<td><input class="button" id="' + tabel_naam + '_' + row + '" type="submit" value="Vee Uit"></td>';
+			}
 
-		tabelHTML += '</tr>';
+			tabelHTML += '</tr>';
+		}
+	} else {
+		tabelHTML += '\
+		<tr>\
+			<th colspan="' + colspan + '" class="error">Geen items in Tabel nie</th>\
+		</tr>\
+		';
 	}
 
 	tabelHTML += '\
@@ -235,31 +242,40 @@ function maakBesprekingsEditTabel(tabel_naam, tipe_skikking_naam, custom_cols = 
 		<tbody>\
 	';
 
+	var colspan = (custom_cols.length ? custom_cols.length : 2) + 1;
 	// Vul tabel met data van skikking
-	for (var row = 0; row < skikkingDB["besprekings_" + tabel_naam].length; row++) {
-		tabelHTML += '<tr>';
-		for (var col = 0; col < skikkingDB["besprekings_" + tabel_naam][row].length; col++) {
-			tabelHTML += '<td><input id="' + 'besprekings_' + tabel_naam + '_' + row + '_' + col + '" value="';
-			if (Array.isArray(skikkingDB["besprekings_" + tabel_naam][row][col])) {
-				var temp = [];
-				for (var k = 0; k < skikkingDB["besprekings_" + tabel_naam][row][col].length; k++) {
-					if (tipe_skikking_naam === null) {
-						temp.push("Bespreking");
-					} else {
-						temp.push(skikkingDB[tipe_skikking_naam][skikkingDB["besprekings_" + tabel_naam][row][col][k]]);
+	if (skikkingDB["besprekings_" + tabel_naam].length > 0) {
+		for (var row = 0; row < skikkingDB["besprekings_" + tabel_naam].length; row++) {
+			tabelHTML += '<tr>';
+			for (var col = 0; col < skikkingDB["besprekings_" + tabel_naam][row].length; col++) {
+				tabelHTML += '<td><input id="' + 'besprekings_' + tabel_naam + '_' + row + '_' + col + '" value="';
+				if (Array.isArray(skikkingDB["besprekings_" + tabel_naam][row][col])) {
+					var temp = [];
+					for (var k = 0; k < skikkingDB["besprekings_" + tabel_naam][row][col].length; k++) {
+						if (tipe_skikking_naam === null) {
+							temp.push("Bespreking");
+						} else {
+							temp.push(skikkingDB[tipe_skikking_naam][skikkingDB["besprekings_" + tabel_naam][row][col][k]]);
+						}
 					}
+					tabelHTML += temp.join(",");
+				} else {
+					var temp = new Date(skikkingDB["besprekings_" + tabel_naam][row][col]);
+					tabelHTML += temp.toLocaleDateString();
 				}
-				tabelHTML += temp.join(",");
-			} else {
-				var temp = new Date(skikkingDB["besprekings_" + tabel_naam][row][col]);
-				tabelHTML += temp.toLocaleDateString();
+				tabelHTML += '" disabled></td>';
 			}
-			tabelHTML += '" disabled></td>';
+
+			tabelHTML += '<td><input class="button" id=besprekings_' + tabel_naam + '_' + row + '" type="submit" value="Vee Uit"></td>';
+
+			tabelHTML += '</tr>';
 		}
-
-		tabelHTML += '<td><input class="button" id=besprekings_' + tabel_naam + '_' + row + '" type="submit" value="Vee Uit"></td>';
-
-		tabelHTML += '</tr>';
+	} else {
+		tabelHTML += '\
+		<tr>\
+			<th colspan="' + colspan + '" class="error">Geen items in Tabel nie</th>\
+		</tr>\
+		';
 	}
 
 	tabelHTML += '\
