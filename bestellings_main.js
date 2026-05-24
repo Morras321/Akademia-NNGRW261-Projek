@@ -237,6 +237,13 @@ function maakMandjie() {
 	</table>\
 	';
 
+	// Sit betaal knoppie by as mandjie iets in het
+	if (mandjie.length > 0) {
+		tabelHTML += '\
+		<div class="vormKnoppies"><input class="button" type="submit" value="Betaal Nou"></div>\
+		';
+	}
+
 	document.getElementById("produkMandjie").innerHTML = tabelHTML;
 }
 

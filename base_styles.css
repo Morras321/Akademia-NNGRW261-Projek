@@ -91,12 +91,17 @@ body > h1 {
 	text-align: center; /* Laat al die teks in die middel wees */
 	align-content: center; /* Laat dinge in die lyn vertikaal in die middel wees */
 	transition: box-shadow 0.2s linear; /* Transition box-shadow */
+	transition: transform 0.1s ease; /* Transition transform vir 0.1 sekondes */
 }
 
-.button:hover {
+.button:hover, .button:active {
 	color: white; /* Maak die kleur wit */
 	background-color: hsl(34, 58%, 42%); /* Maak die agtergrond goud */
 	box-shadow: 0px 0px 10px hsl(34, 58%, 42%); /* Gee 'n goue skaduwee */
+}
+
+.button:active {
+	transform: scale(0.95); /* Skaal knoppie na 95% */
 }
 /*==============================================*/
 
@@ -347,6 +352,12 @@ input:focus:valid {
 
 input:focus:invalid {
 	background: rgb(255, 232, 233); /* Stel die agtergrond kleur wanneer daar op een van die teks input tipes gedruk word en die teks volg nie die form se reels nie */
+}
+
+/* Stel agtergrond van submit en reset knoppies om groen of rooi hierbo te oorskryf */
+input[type="submit"]:focus, input[type="reset"]:focus, input[type="submit"]:focus:valid, input[type="submit"]:focus:invalid {
+	background: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
+	background-color: hsl(34, 58%, 42%); /* Stel die agtergrond kleur */
 }
 /*==============================================*/
 

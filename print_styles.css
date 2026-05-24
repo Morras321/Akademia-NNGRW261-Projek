@@ -90,9 +90,24 @@ caption {
 	text-transform: uppercase;
 }
 
-/* Laat die papier nie oorgaan na 'n nuwe een binne die form nie */
+/* Steek alle forms weg */
 form {
-	page-break-inside: avoid;
+	display: none;
+}
+
+/* Steek alle knoppies weg */
+button {
+	display: none;
+}
+
+/* Steek alle submit knoppies weg */
+input[type="submit"] {
+	display: none;
+}
+
+/* Steek 'n h1 weg as hy 'n .Pryslys klas element as 'n direkte "sibling" het */
+h1:has(+ .Pryslys) {
+	display: none;
 }
 
 /* Laat die papier nie oorgaan na 'n nuwe een binne 'n section' nie */
